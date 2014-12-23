@@ -420,12 +420,8 @@
         Android and Java environment to run the examples and complete
         the programming assignments?</b>
 
-      <P>The POSA MOOC will use the same Android Studio-based Android
-        development environment as Dr. Porter's earlier MOOCs in this
-        Specialization on <a
-        href="https://www.coursera.org/course/android">Programming
-        Mobile Applications for Android Handheld Systems</a>,
-        Step-by-step instructions on how to setup an Android
+      <P>The POSA MOOCs will use the Android Studio-based Android
+        development environment.  Step-by-step instructions on how to setup an Android
         development environment using Android Studio and Java are
         available <a href="">here</a>.  If you're using a non-Android
         Studio development environment or want to use a different
