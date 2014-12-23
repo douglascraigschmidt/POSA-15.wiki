@@ -346,6 +346,8 @@
         successfully attain a Verified Certificate in allthe MOOCs.
         </p> </li>
 
+<li><b>Do students who took the previous version of this course in 2014 need to retake it to continue with the MoCCA Specialization series?</b> <p>If you have already earned a Verified Certificate in the previous version of this course, "Pattern-Oriented Software Architectures: Programming Mobile Services for Android Handheld Systems” offered in May 2014, you do not need to retake this course to continue towards the Specialization certificate and final project in 2015. Please consult the <a href="https://courserahelp.zendesk.com/hc/en-us/articles/201223289-Specializations">Specializations Help Center</a> or contact the <a href="https://courserahelp.zendesk.com/hc/en-us/requests/new?ticket_form_id=19009">Coursera support team</a> if you are not sure whether you qualify.</P></li>
+
     <li> <b>What is a "trans-institutional MOOC Specialization"?</b>
 
       <p>This MOOC and two other MOOCs (<a
