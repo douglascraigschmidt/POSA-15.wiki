@@ -546,14 +546,12 @@
     </p>
     </li>
 
-    <li> <b>Why does this MOOC's name start with "Pattern-Oriented
-        Software Architecture?</b>
+    <li> <b>Why do these MOOCs' names start with "posa"?</b>
 
       <p>All MOOCs <a
-        href="http://www.dre.vanderbilt.edu/~schmidt/">Douglas
-        C. Schmidt</a> teaches on Coursera have a focus on <a
+        href="http://www.dre.vanderbilt.edu/~schmidt/">I</a> teach on the Coursera platform have a focus on <a
         href="http://www.dre.vanderbilt.edu/~schmidt/POSA">pattern-oriented
-        software architecture</a>, which is a programming paradigm
+        software architecture</a> (POSA), which is a software development paradigm
         that applies patterns to guide the design and implementation
         of software frameworks, components, and applications. The
         details of what sorts of patterns--and what applications of
