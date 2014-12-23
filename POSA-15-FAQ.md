@@ -384,7 +384,7 @@
         take them all in different order--you're certainly welcome to
         do so, and you'll still learn a lot. You do need to be
         familiar with the core Java and Android topics he covered in
-        his MOOC or you'll be lost (see FAQ item #@@ about for
+        his MOOC or you'll be lost (see FAQ item #7 about for
         suggestions on what you'll need to know and how to learn
         it). Naturally, if you take all the courses in this sequence
         in the order presented you'll gain a deeper, end-to-end
@@ -542,7 +542,7 @@
         href="https://www.coursera.org/course/posasoftware">this
         link.</a> A summary of the 2013 POSA MOOC is also available <a
         href="http://www.dre.vanderbilt.edu/~schmidt/Coursera/spring-2013-posa.html">here</a>.</LI>
-        </ul>
+        </ul><p>
     </p>
     </li>
 
@@ -608,7 +608,7 @@
         deadlines. However, students who unable to do the assignments
         in the allotted time frame should consider "auditing" the POSA
         MOOC for this offering and then take it again if/when it's
-        offered again in the future. Please see item #@@ in the FAQ at
+        offered again in the future. Please see item #29 in the FAQ at
         <a
         href="http://www.coursera.org/course/posa">http://www.coursera.org/course/posa</a>
         for more thoughts on if/when these MOOCs may be offered again.
