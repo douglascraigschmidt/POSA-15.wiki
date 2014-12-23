@@ -258,7 +258,7 @@
         a google search for information about the browser that you're
         using.</P>
 
-        <A>After the POSA MOOC starts you'll also be able to download
+        <P>After the POSA MOOC starts you'll also be able to download
         the videos and use the media player on your computer to obtain
         fine-grained control over the playback speed. The Coursera
         platform also provides English subtitles for all the videos
@@ -520,24 +520,26 @@
     <li> <b>Where is the material from earlier POSA MOOCs available
         online?</b>
 
+        <P>The material from the earlier POSA MOOCs is available as follows:
+
         <ul>
-        <li>2014 POSA MOOC</LI> -- <p>All the video lectures, assignments, quizzes, and discussion
+        <li><b>2014 POSA MOOC</B> -- <p>All the video lectures, assignments, quizzes, and discussion
         forum postings from the 2014 offering of the POSA MOOC is
         available <a
         href="https://class.coursera.org/posa-002/lecture/index">here</a>,
         though you may need to register first at <a
         href="https://www.coursera.org/course/posa">this
         link.</a> A summary of the 2014 POSA MOOC is also available <a
-        href="http://www.dre.vanderbilt.edu/~schmidt/Coursera/spring-2014-posa.html">here</a>.
+        href="http://www.dre.vanderbilt.edu/~schmidt/Coursera/spring-2014-posa.html">here</a>. </LI>
 
-        <li>2013 POSA MOOC</LI> -- <p>All the video lectures, assignments, quizzes, and discussion
-        forum postings from the 2013 offering of the POSA MOOC is
-        available <a
+        <li><b>2013 POSA MOOC</b> -- <p>All the video lectures,
+        assignments, quizzes, and discussion forum postings from the
+        2013 offering of the POSA MOOC is available <a
         href="https://class.coursera.org/posasoftware-001/lecture/index">here</a>,
         though you may need to register first at <a
         href="https://www.coursera.org/course/posasoftware">this
         link.</a> A summary of the 2013 POSA MOOC is also available <a
-        href="http://www.dre.vanderbilt.edu/~schmidt/Coursera/spring-2013-posa.html">here</a>.
+        href="http://www.dre.vanderbilt.edu/~schmidt/Coursera/spring-2013-posa.html">here</a>.</LI>
         </ul>
     </p>
     </li>
@@ -1095,4 +1097,5 @@ will be no extra assignments.  </p> </li>
     </li>
 
   </ol> 
+
 
