@@ -67,7 +67,7 @@
       <p>All the core material in these MOOCs will be presented in
       live lectures, which are automatically recorded and made
       available in the "Video Lectures" portion of the POSA MOOC
-      websites, as discussed above.  In addition, there will also be
+      websites, as discussed in FAQ item #2.  In addition, there will also be
       supplemental pre-recorded videos for much of the lecture
       material. These lectures come from various sources, including
       the lectures from offerings of my Vanderbilt course <A HREF="http://www.dre.vanderbilt.edu/~schmidt/cs282/">CS 282</a> on Android discussed in FAQ
