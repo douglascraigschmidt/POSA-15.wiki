@@ -70,9 +70,9 @@
       websites, as discussed above.  In addition, there will also be
       supplemental pre-recorded videos for much of the lecture
       material. These lectures come from various sources, including
-      the lectures from earlier offerings of CS 282 discussed in FAQ
-      item #@@ and pre-recorded videos from the 2014 POSA MOOC, which
-      are available at the link provided in FAQ item #@@.
+      the lectures from offerings of my Vanderbilt course <A HREF="http://www.dre.vanderbilt.edu/~schmidt/cs282/">CS 282</a> on Android discussed in FAQ
+      item #12 and pre-recorded videos from the 2014 POSA MOOC, which
+      are available at the link provided in FAQ item #27.
       Supplemental lectures are optional, which means that they may or
       may not be "quizzified".  Feel free to watch them if you find
       them helpful and skip them if they aren't helpful to you.  </p>
@@ -284,8 +284,8 @@
         videos?</b>
 
       <p>Many hours of videos from my Vanderbilt course <a
-        href="http://www.dre.vanderbilt.edu/~schmidt/cs282/">CS 282:
-        Systems Programming with Android</a> available on YouTube
+        href="http://www.dre.vanderbilt.edu/~schmidt/cs282/">CS 282</A>
+       course on Android available on YouTube
         playlists, including the <a
         href="http://www.youtube.com/watch?v=lHbIwoevePE&amp;list=PLZ9NgFYEMxp50tvT8806xllaCbd31DpDy">2013</a>
         and <A
@@ -525,7 +525,7 @@
         <P>The material from the earlier POSA MOOCs is available as follows:
 
         <ul>
-        <li><b>2014 POSA MOOC</B> -- <p>All the video lectures, assignments, quizzes, and discussion
+        <li><b>2014 POSA MOOC</B> -- All the video lectures, assignments, quizzes, and discussion
         forum postings from the 2014 offering of the POSA MOOC is
         available <a
         href="https://class.coursera.org/posa-002/lecture/index">here</a>,
@@ -534,7 +534,7 @@
         link.</a> A summary of the 2014 POSA MOOC is also available <a
         href="http://www.dre.vanderbilt.edu/~schmidt/Coursera/spring-2014-posa.html">here</a>. </LI>
 
-        <li><b>2013 POSA MOOC</b> -- <p>All the video lectures,
+        <li><b>2013 POSA MOOC</b> -- All the video lectures,
         assignments, quizzes, and discussion forum postings from the
         2013 offering of the POSA MOOC is available <a
         href="https://class.coursera.org/posasoftware-001/lecture/index">here</a>,
@@ -840,11 +840,11 @@
         </p> </li>
 
     <li><b>Where is the source code for examples and assignment
-        solutions from the Vanderbilt <a
+        solutions from the Vanderbilt courses <a
         href="http://www.dre.vanderbilt.edu/~schmidt/cs282/"><b>CS
-        282: Systems Programming for Android</a> and <a
-        href="http://www.dre.vanderbilt.edu/~schmidt/cs251/">CS 251:
-        Intermediate Software Design</a> courses?</b> <p>The <a
+        282</a> on Android and <a
+        href="http://www.dre.vanderbilt.edu/~schmidt/cs251/">CS 251</A>
+        on patterns?</b> <p>The <a
         href="http://www.dre.vanderbilt.edu/~schmidt/LiveLessons/#JavaSourceCode">source
         code</a> for the Java variant of the CS 251 "expression tree
         processing application" is available as part of the
