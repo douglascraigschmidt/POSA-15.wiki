@@ -955,7 +955,7 @@
         segments) and ask students questions about what they've been
         watching. All of Section 0 and the intros to each Section or
         Module are considered "introductory" videos. Likewise, the
-        "Supplemental Lectures" described in FAQ item #@@ may not have
+        "Supplemental Lectures" described in FAQ item #3 may not have
         in-video quizzes. In-quiz videos only appear if you stream the
         videos from the Coursera server, but don't appear if you
         download the videos to your local computer first.
@@ -972,9 +972,7 @@
       title="Link:
       https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4tbiFYip6tDNIEBRUDyPQK&amp;feature=mh_lolz">YouTube
       playlist</a> are synchronized better, so you might try watching
-      them (they are identical to what's on the Coursera website). If
-      all else fails, consider applying the suggestions in FAQ item
-      #@@ above.
+      them (they are identical to what's on the Coursera website). 
       </P>
     </li>
 
