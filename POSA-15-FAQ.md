@@ -362,9 +362,9 @@
         White from Vanderbilt University) have been designed to
         complement each other as part of the Coursera Specialization
         on <a
-        href="https://www.coursera.org/specialization/mobilecloudcomputing/2"
+        href="https://www.coursera.org/specialization/mobilecloudcomputing2/36"
         title="Link:
-        https://www.coursera.org/specialization/mobilecloudcomputing/2">Mobile
+        https://www.coursera.org/specialization/mobilecloudcomputing2/36">Mobile
         Cloud Computing with Android</a>. In particular, the
         programming assignments and the course project for the MOOCs
         will be coordinated. Additional information on our
@@ -786,7 +786,7 @@
         MoCCA Specialization?</b>
 
       <p>The MOOCs that comprise the <a
-        href="https://www.coursera.org/specialization/mobilecloudcomputing/2">MoCCA
+        href="https://www.coursera.org/specialization/mobilecloudcomputing2/36">MoCCA
         Specialization</a> cover a wide range of Android and Cloud
         Computing middleware and application topics, as summarized in
         <a href="https://www.youtube.com/watch?v=JSkvChTSanM">this
