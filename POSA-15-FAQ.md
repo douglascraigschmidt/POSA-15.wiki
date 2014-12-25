@@ -344,9 +344,13 @@
         next, at which point you'll be eligible to take the next
         offering of the Capstone project course once you'll
         successfully attain a Verified Certificate in all the MOOCs.
-        </p> </li>
+        </p> 
 
-<li><b>Do students who took the previous version of this course in 2014 need to retake it to continue with the MoCCA Specialization series?</b> <p>If you have already earned a Verified Certificate in the previous version of this course, "Pattern-Oriented Software Architectures: Programming Mobile Services for Android Handheld Systems” offered in May 2014, you do not need to retake this course to continue towards the Specialization certificate and final project in 2015. Please consult the <a href="https://courserahelp.zendesk.com/hc/en-us/articles/201223289-Specializations">Specializations Help Center</a> or contact the <a href="https://courserahelp.zendesk.com/hc/en-us/requests/new?ticket_form_id=19009">Coursera support team</a> if you are not sure whether you qualify.</P></li>
+        <p>Students who took the first offering of the MoCCA Specialization need to have achieved a "Verified 
+         Certificate with Distinction" to be eligible for the MoCCA Capstone. Students who take subsequent offerings of the MoCCA Specialization need only achieve a "Verified Certificate" to be eligible for the MoCCA Capstone since subsequent offerings of the MoCCA Specialization require all students who achieve a "Verified Certificate" to complete the programming assignments successfully.
+        </P> </li>
+
+<li><b>Do students who took the previous versions of MoCCA Specialization in 2014 need to retake them to continue with subsequent MoCCA Specialization series?</b> <p>If you have already earned a Verified Certificate with Distinction in any of the 2014 offerings of MOOCs in the MoCCA Specialization you do not need to retake the corresponding pair(s) of new MOOCs again to continue towards the MoCCA Specialization certificate and final project in 2015. Please consult the <a href="https://courserahelp.zendesk.com/hc/en-us/articles/201223289-Specializations">Specializations Help Center</a> or contact the <a href="https://courserahelp.zendesk.com/hc/en-us/requests/new?ticket_form_id=19009">Coursera support team</a> if you are not sure whether you qualify.</P></li>
 
     <li> <b>What is a "trans-institutional MOOC Specialization"?</b>
 
