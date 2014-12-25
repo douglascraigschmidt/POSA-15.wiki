@@ -1099,5 +1099,5 @@ will be no extra assignments.  </p> </li>
 <li> Simplify future extensions to the MoCCA Specialization, e.g., there are a total of six MOOCs (plus the Capstone course) in the latest Specialization, which may be extended further in future offerings.
 </ul> </P> </li>
 
-At some point, we are also considering running the MoCCA Specialization more frequently (e.g., with a new Specialization starting every month -- and ultimately "on-demand"), so it'll be much easier for students to fit these MOOCs into their schedules. 
+We are also considering running the MoCCA Specialization more frequently (e.g., with a new Specialization starting every month -- and ultimately "on-demand"), so it'll be much easier for students to fit these MOOCs into their schedules. 
   </ol> 
