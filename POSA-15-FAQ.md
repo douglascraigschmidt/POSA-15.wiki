@@ -1092,12 +1092,15 @@ will be no extra assignments.  </p> </li>
 
 <li> <b>Why has the POSA MOOC been split into two courses?</b>
 
-      <p>Each of the original three MOOCs in the Mobile Cloud Computing with Android (MoCCA) Specialization have been split into multiple courses to 
+      <p>Each of the original three MOOCs in the Mobile Cloud Computing with Android (MoCCA) Specialization have been split into multiple courses, e.g., there are a total of six MOOCs (plus the Capstone course) in the latest Specialization. The motivations for this change are to 
 <ul>
-<li> Provide greater flexibility in terms of scheduling, e.g., so instructors and students don't need to devote 8-10 weeks to a single MOOC without any breaks,
-<li> Make it easier to reorganize the content of the lectures to convey the material more effectively over the entire Specialization,
-<li> Simplify future extensions to the MoCCA Specialization, e.g., there are a total of six MOOCs (plus the Capstone course) in the latest Specialization, which may be extended further in future offerings.
+<li> Provide greater flexibility in terms of scheduling, e.g., so instructors and students don't need to devote 8-10 weeks to a single MOOC without any breaks and
+<li> Make it easier to reorganize the content of the lectures to convey the material more effectively over the entire Specialization.
 </ul> </P> </li>
 
 We are also considering running the MoCCA Specialization more frequently (e.g., with a new Specialization starting every month -- and ultimately "on-demand"), so it'll be much easier for students to fit these MOOCs into their schedules. 
+
+In the future, we're also considering extending the MoCCA Specialization (or offering multiple inter-connected Specializations) to create a larger number of shorter classes to cover a wider range of topics that are needed to be effective a developing mobile cloud computing applications/services with Android. In particular, our experience with the first offering of the MoCCA Specialization was that many students had insufficient background in foundational topics, such as object-oriented design and programming, Java, software engineering, concurrency, networking, patterns, etc., which made it hard for them to succeed in mastering the concepts and skills associated with mobile cloud computing.  Rather than trying to pack all this material into a small number of long MOOCs, our reorganization/reboot will make it easier to connect a larger number of smaller MOOCs into more comprehensive Specialization(s).
+
+
   </ol> 
