@@ -1090,6 +1090,14 @@ will be no extra assignments.  </p> </li>
         </ul>
     </li>
 
-  </ol> 
+<li> <b>Why has the POSA MOOC been split into two courses?</b>
 
+      <p>Each of the original three MOOCs in the Mobile Cloud Computing with Android (MoCCA) Specialization have been split into multiple courses to 
+<ul>
+<li> Provide greater flexibility in terms of scheduling, e.g., so instructors and students don't need to devote 8-10 weeks to a single MOOC without any breaks, and
+<li> Make it easier to reorganize the content of the lectures to convey the material more effectively over the entire Specialization.  
+</ul>
+There are a total of six MOOCs in the latest MoCCA Specialization, which may be extended further in future offerings. </P> </li>
+
+  </ol> 
 
