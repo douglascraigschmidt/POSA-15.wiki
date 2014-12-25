@@ -327,7 +327,7 @@
         course, you'll need to follow the instructions described in
         the next FAQ entry below.  </p> </li>
 
-    <li> <b>Who is eligible to take the Capstone project course?</b>
+    <li> <b>Who is eligible to take the MoCCA Specialization Capstone project course?</b>
 
       <p>Like all Coursera Specializations, the Capstone project
         course is only available to students who take the Signature
@@ -335,15 +335,15 @@
         only students in the Signature Track who receive a "Verified
         Certificate" in all preceding MOOCs are eligible to enroll in
         the Capstone project course. If you didn't attain a Verified
-        Certificate with Distinction in Professor Porter's MOOCs in
+        Certificate in Professor Porter's MOOCs in
         the MoCCA Specialization, you are still welcome to attempt a
         Verified Certificate in the remaining MOOCs in the MoCCA
         Specialization. If you succeed in attaining the Verified
-        Certificates with Distintion in these two MOOC all you'll need
+        Certificates in these other MOOCs all you'll need
         to do is take Professor Porter's MOOCs when they are offered
         next, at which point you'll be eligible to take the next
         offering of the Capstone project course once you'll
-        successfully attain a Verified Certificate in allthe MOOCs.
+        successfully attain a Verified Certificate in all the MOOCs.
         </p> </li>
 
 <li><b>Do students who took the previous version of this course in 2014 need to retake it to continue with the MoCCA Specialization series?</b> <p>If you have already earned a Verified Certificate in the previous version of this course, "Pattern-Oriented Software Architectures: Programming Mobile Services for Android Handheld Systems” offered in May 2014, you do not need to retake this course to continue towards the Specialization certificate and final project in 2015. Please consult the <a href="https://courserahelp.zendesk.com/hc/en-us/articles/201223289-Specializations">Specializations Help Center</a> or contact the <a href="https://courserahelp.zendesk.com/hc/en-us/requests/new?ticket_form_id=19009">Coursera support team</a> if you are not sure whether you qualify.</P></li>
@@ -1094,9 +1094,10 @@ will be no extra assignments.  </p> </li>
 
       <p>Each of the original three MOOCs in the Mobile Cloud Computing with Android (MoCCA) Specialization have been split into multiple courses to 
 <ul>
-<li> Provide greater flexibility in terms of scheduling, e.g., so instructors and students don't need to devote 8-10 weeks to a single MOOC without any breaks, and
-<li> Make it easier to reorganize the content of the lectures to convey the material more effectively over the entire Specialization.  
-<li> Simplify future extensions to the MoCCA Specialization, e.g. there are a total of six MOOCs in the latest Specialization, which may be extended further in future offerings.
+<li> Provide greater flexibility in terms of scheduling, e.g., so instructors and students don't need to devote 8-10 weeks to a single MOOC without any breaks,
+<li> Make it easier to reorganize the content of the lectures to convey the material more effectively over the entire Specialization,
+<li> Simplify future extensions to the MoCCA Specialization, e.g., there are a total of six MOOCs (plus the Capstone course) in the latest Specialization, which may be extended further in future offerings.
 </ul> </P> </li>
 
+At some point, we are also considering running the MoCCA Specialization more frequently (e.g., with a new Specialization starting every month -- and ultimately "on-demand"), so it'll be much easier for students to fit these MOOCs into their schedules. 
   </ol> 
