@@ -1051,13 +1051,12 @@ will be no extra assignments.  </p> </li>
 
     <li><b>How can I prepare in advance for the upcoming
         Programming Cloud Services for Android Handheld Systems
-        course?</b> 
+        MOOCs?</b> 
 
-      <p>The course will cover a number of topics on HTTP
-        communication in Android and HTTP-based cloud services with
+      <p>The MOOCs following the POSA MOOCs will cover a number of topics on HTTP-based cloud services with
         the Java Spring Framework. Before you start preparing for the
         cloud course, ensure that you understand the concurrency
-        material from the POSA course, particularly AsyncTasks and
+        material from the POSA MOOCs, particularly AsyncTasks and
         Handlers. Some helpful resources to get a jumpstart on the
         cloud course are:
 
@@ -1074,10 +1073,6 @@ will be no extra assignments.  </p> </li>
         title="Link:
         http://developer.android.com/training/basics/network-ops/connecting.html">http://developer.android.com/training/basics/network-ops/connecting.html</a>)</p></li>
 
-          <li><p>The basic components of HTTP (<a
-        href="http://www.jmarshall.com/easy/http/" title="Link:
-        http://www.jmarshall.com/easy/http/">http://www.jmarshall.com/easy/http/</a>)
-            </p>
           </li>
 
           <li><p>For other more advanced topics that are both within and
