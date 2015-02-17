@@ -1076,9 +1076,6 @@ will be no extra assignments.  </p> </li>
         href="http://developer.android.com/training/basics/network-ops/connecting.html"
         title="Link:
         http://developer.android.com/training/basics/network-ops/connecting.html">http://developer.android.com/training/basics/network-ops/connecting.html</a>)</p></li>
-
-          </li>
-
           <li><p>For other more advanced topics that are both within and
         beyond the scope of the cloud course, Spring has a
         comprehensive set of guides (<a href="http://spring.io/guides"
