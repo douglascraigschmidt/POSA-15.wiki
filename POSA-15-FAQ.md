@@ -893,7 +893,7 @@
         <li> You might try implementing the assignments given in my <a
         href="http://www.dre.vanderbilt.edu/~schmidt/cs282/index.html#assignments"
         title="Link: http://www.dre.vanderbilt.edu/~schmidt/cs282/index.html#assignments">CS
-        282</a> and <A HREF="http://www.dre.vanderbilt.edu/~schmidt/cs251/index.html#assignments">CS 251</a> classes at Vanderbilt. 
+        282</a> and <A HREF="http://www.dre.vanderbilt.edu/~schmidt/cs251/index.html#assignments">CS 251</a> classes at Vanderbilt. <p>
         </ul>
       </p> </li>
 
