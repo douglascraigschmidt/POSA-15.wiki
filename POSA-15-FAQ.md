@@ -70,7 +70,7 @@
       websites, as discussed in FAQ item #2.  In addition, there will also be
       supplemental pre-recorded videos for much of the lecture
       material. These lectures come from various sources, including
-      the lectures from offerings of my Vanderbilt course <A HREF="http://www.dre.vanderbilt.edu/~schmidt/cs282/">CS 282</a> on Android discussed in FAQ
+      the lectures from offerings of my Vanderbilt courses on Android (e.g., <A HREF="http://www.dre.vanderbilt.edu/~schmidt/cs282/">CS 282</a> and <A HREF="http://www.dre.vanderbilt.edu/~schmidt/cs251">CS 251</a>) discussed in FAQ
       item #12 and pre-recorded videos from the 2014 POSA MOOC, which
       are available at the link provided in FAQ item #27.
       Supplemental lectures are optional, which means that they may or
@@ -280,17 +280,16 @@
         provided at the bottom of many slides, which are listed on the
         2015 POSA MOOC wiki maintained by students.  </p> </li>
 
-    <li><b>How do the CS 282 videos relate to the 2015 POSA MOOC
+    <li><b>How do the CS 282 and CS 251 videos relate to the 2015 POSA MOOC
         videos?</b>
 
-      <p>Many hours of videos from my Vanderbilt course <a
-        href="http://www.dre.vanderbilt.edu/~schmidt/cs282/">CS 282</A>
-       course on Android available on YouTube
+      <p>Many hours of videos from my Vanderbilt courses 
+       on Android available on YouTube
         playlists, including the <a
         href="http://www.youtube.com/watch?v=lHbIwoevePE&amp;list=PLZ9NgFYEMxp50tvT8806xllaCbd31DpDy">2013</a>
         and <A
         HREF="https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4KSJPUyaQCj7x--NQ6kvcX">2014</a>
-        offerings of CS 282. These videos overlap with much the
+        offerings of CS 282 and my <A HREF="https://www.youtube.com/playlist?list=PLZ9NgFYEMxp7lylj-XC8h1kjatOjbh9ne">2015</A> offering of CS 251. These videos overlap with some of the
         material presented in the 2015 POSA MOOCs. However, these
         YouTube videos are not a substitute for videos in the 2015
         POSA MOOCs, which will be aligned with the programming
@@ -561,13 +560,13 @@
       </p>
     </li>
 
-    <li> <b>What are the plans for offering the MoCCA Specialization
+    <li> <b>What are the plans/schedule for offering the MoCCA Specialization
         again in the future?</b>
 
-      <P>We hope to offer the MoCCA Specialization again in the
-      future, though we don't have concrete plans yet.  As soon as
-      these plans are finalized we'll post an announcement with the
-      start dates and detailed schedule.  </p> </li>
+      <P>We plan to offer the MoCCA Specialization again in the
+      future, though we don't have concrete schedule yet.  As soon as
+      these schedule is finalized the
+      start dates will be posted <A HREF="https://www.coursera.org/specialization/mobilecloudcomputing2/36">here</A>. Note that Prof. Porter's MOOCs on "Programming Mobile Applications for Android Handheld Systems" run much more frequently than the other MOOCs in the MoCCA Specialization.  At some point we hope to increase the frequency at which these other MOOCs are offered, but there are no concrete plans yet. </p> </li>
 
     <li> <b>How long will the course material be available online
         after the MOOC ends?</b> 
