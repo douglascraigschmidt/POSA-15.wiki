@@ -33,7 +33,7 @@
         that is most convenient for you.  The interactive live
         lectures will be held on Friday mornings at 10am eastern time
         via Google Handout.  These lectures will be recorded,
-        post-produced, and then made available for students who aren't
+        post-produced, captioned, and then made available for students who aren't
         able to attend the live lectures. </P>
 
         <P> There will be periodic programming assignments that will
