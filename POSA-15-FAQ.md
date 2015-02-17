@@ -881,20 +881,21 @@
       </p>
     </li>
 
-    <li><b>The introductory assignments are too easy - are there other
+    <li><b>The programming assignments are too easy - are there other
         programs we can write to get experience with more advanced
         Android concurrency and communication mechansisms?</b>
 
-      <p>If you get bored with these assignments and want to try
-        writing more interesting programs, you might try writing the
-        solutions without using the provided skeletons.  If that's
-        still to easy, please see the <a
-        href="http://www.dre.vanderbilt.edu/~schmidt/cs282/"
-        title="Link: http://www.dre.vanderbilt.edu/~schmidt/cs282/">CS
-        282</a> programming assignments available <a
-        href="http://www.dre.vanderbilt.edu/~schmidt/cs282/index.html#assignments">here</a>. We'll
-        cover some of these topics later in the MOOC, but you're
-        welcome to check this stuff out now.  </p> </li>
+      <p>If you get bored with these programming assignments and want to try
+        writing more interesting programs you have several options:
+
+        <ul>
+        <li> You might try writing the solutions without using any of the provided skeletons. <p> 
+        <li> You might try implementing the assignments given in my <a
+        href="http://www.dre.vanderbilt.edu/~schmidt/cs282/index.html#assignments"
+        title="Link: http://www.dre.vanderbilt.edu/~schmidt/cs282/index.html#assignments">CS
+        282</a> and <A HREF="http://www.dre.vanderbilt.edu/~schmidt/cs251/index.html#assignments">CS 251</a> classes at Vanderbilt. 
+        </ul>
+      </p> </li>
 
     <li><b>Since many of the assignments have been posted to GitHub
         can we work on them prior to their official release?</b>
