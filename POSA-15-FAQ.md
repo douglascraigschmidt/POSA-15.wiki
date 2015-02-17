@@ -89,9 +89,9 @@
         development at both a conceptual level (e.g., an understanding
         of software patterns, object-oriented design, and frameworks)
         and a practical level (e.g., experience programming Android
-        applications using Java, <A HREF="http://www.eclipse.org">Eclipse</A>, and <a
+        applications using Java, <A HREF="http://www.eclipse.org">Eclipse</A> and/or <a
         href="http://en.wikipedia.org/wiki/Android_Studio">Android
-        Studio</a>). Students in this course are expected to be (1)
+        Studio</a>, and <A HREF="http://www.gitlab.com">Git</A>). Students in this course are expected to be (1)
         familiar with Java, Eclipse and/or Android Studio, and source code control
         systems and (2) capable of learning new material without
         significant hand-holding by the teachers and course staff.</p>
@@ -116,11 +116,11 @@
     <li><b>What are your assumptions about--and expectations
         for--students taking this MOOC?</b>
 
-      <p>As mentioned in FAQ item #2 above, this MOOC is based on material we teach to
+      <p>As mentioned in FAQ item #4, this MOOC is based on material we teach to
         senior-level undergraduate students at Vanderbilt. This
         material is intended for self-motivated students who
         <ul>
-        <li> Know Java, Android Studio, and Git (or can learn them quickly on
+        <li> Know Java, Eclipse and/or Android Studio, and Git (or can learn them quickly on
         their own) 
         <li> Want to understand both the concepts and
         practice of developing mobile software applications and services
@@ -155,11 +155,11 @@
         </li>
 
     <li> <b>Can students take this course if they have little/no prior
-      experience programming Android and/or Java in Android Studio?</b>
+      experience programming Android and/or Java in Eclipse and/or Android Studio?</b>
 
       <p>Our course assumes that students are comfortable programming
         in Java and have some experience programming Android apps in
-        Android Studio. If you don't have any Java programming
+        Eclipse and/or Android Studio. If you don't have any Java programming
         background you might consider taking the course <a
         href="https://www.udemy.com/java-tutorial/">Java for Complete
         Beginners</a>. Likewise, you might also benefit from the <a
@@ -227,12 +227,12 @@
         to know the students in the MOOC so the learning environment
         will be more like a face-to-face course. Due to extremely
         limited course staffing resources, questions about installing
-        or using Android Studio, GitHub,the Android emulator,
+        or using Eclipse, Android Studio, Git,the Android emulator,
         debugger, etc. will need to be addressed by Community TAs
         and/or other students taking this MOOC. Step-by-step
         instructions on how to setup an Android development
-        environment using Java, Android Studio, and GitHub are
-        available <A HREF="">here</a>.  </p> </li>
+        environment using Java, Eclipse and/or Android Studio, and Git are
+        available <A HREF="https://class.coursera.org/posaconcurrency-001/wiki/Installing_and_Using_Software">here</a>.  </p> </li>
 
     <li> <b>How many and what types of programming assignments will
       there be in this MOOC?</b>
@@ -423,11 +423,9 @@
         Android and Java environment to run the examples and complete
         the programming assignments?</b>
 
-      <P>The POSA MOOCs will use the Android Studio-based Android
-        development environment.  Step-by-step instructions on how to setup an Android
-        development environment using Android Studio and Java are
-        available <a href="">here</a>.  If you're using a non-Android
-        Studio development environment or want to use a different
+      <P>Programming assignments for the POSA MOOCs will use the Eclipse and/or Android Studio-based Android
+        development environment.  Step-by-step instructions on how to setup the software development environment is
+        available <a href="https://class.coursera.org/posaconcurrency-001/wiki/Installing_and_Using_Software">here</a>.  If you're using a different development environment or want to use a different
         build tool (such as <a
         href="https://code.google.com/p/maven-android-plugin/">Maven</a>)
         you'll need to enlist the help of other students on the online
