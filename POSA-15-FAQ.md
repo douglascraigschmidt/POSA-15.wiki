@@ -897,18 +897,18 @@
         </ul>
       </p> </li>
 
-    <li><b>Since many of the assignments have been posted to GitHub
+    <li><b>Since many assignments have been posted to GitHub
         can we work on them prior to their official release?</b>
 
       <p>You're welcome to work ahead on these assignments, which is
-        one of the reasons why we've put manhy of them out early.
-        However, some things are likely to change based on a number of
+        one reason why release them out early.
+        However, some aspects of the assignments may change based on a number of
         factors, such as feedback from students, improved JUnit tests,
         bug fixes, etc.  Although it's unlikely you'll need to do a
         wholesale rewrite of your solution (mostly the JUnit tests
         should get more thorough) until the assignment is officially
         posted via the "Programming Assignments and Assessments" tab
-        you'll need to be prepare for some changes.
+        you'll need to be prepare for some changes if you work ahead.
       </p>
     </li> 
 
