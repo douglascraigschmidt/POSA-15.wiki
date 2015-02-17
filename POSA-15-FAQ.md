@@ -346,7 +346,7 @@
         successfully attain a Verified Certificate in all the MOOCs.
         </p> 
 
-        <p>Students who took the first offering of the MoCCA Specialization need to have achieved a "Verified 
+        <p>Students who took the first offering of the MoCCA Specialization in 2014 need to have achieved a "Verified 
          Certificate with Distinction" to be eligible for the MoCCA Capstone. Students who take subsequent offerings of the MoCCA Specialization need only achieve a "Verified Certificate" to be eligible for the MoCCA Capstone since subsequent offerings of the MoCCA Specialization require all students who achieve a "Verified Certificate" to complete the programming assignments successfully.
         </P> </li>
 
