@@ -85,24 +85,24 @@
         senior-level undergraduate courses we teach at Vanderbilt,
         such as the <a
         href="http://www.dre.vanderbilt.edu/~schmidt/cs282/">CS
-        282</a> course, which focuses on teaching mobile software
+        282</a> and <A HREF="http://www.dre.vanderbilt.edu/~schmidt/cs251">CS 251</a> courses, which focus on teaching mobile software
         development at both a conceptual level (e.g., an understanding
         of software patterns, object-oriented design, and frameworks)
         and a practical level (e.g., experience programming Android
-        applications using Java and <a
+        applications using Java, <A HREF="http://www.eclipse.org">Eclipse</A>, and <a
         href="http://en.wikipedia.org/wiki/Android_Studio">Android
         Studio</a>). Students in this course are expected to be (1)
-        familiar with Java, Android Studio, and source code control
-        systems, and (2) capable of learning new material without
+        familiar with Java, Eclipse and/or Android Studio, and source code control
+        systems and (2) capable of learning new material without
         significant hand-holding by the teachers and course staff.</p>
 
-        <P>The lecture material in CS 282 is based on the material
+        <P>The lecture material in CS 282 and CS 251 are based on the material
         shown in this MOOC (earlier versions these lectures are
         available on my YouTube playlists for <a
         href="http://www.youtube.com/watch?v=lHbIwoevePE&amp;list=PLZ9NgFYEMxp50tvT8806xllaCbd31DpDy">CS
-        282 in 2013</a> and <A
+        282 in 2013</a>, <A
         HREF="https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4KSJPUyaQCj7x--NQ6kvcX">CS
-        282 in 2014</a>). However, the quizzes, programming
+        282 in 2014</a>, and <A HREF="https://www.youtube.com/playlist?list=PLZ9NgFYEMxp7lylj-XC8h1kjatOjbh9ne">CS 251 in 2015</A>). However, the quizzes, programming
         assignments, and degree of feedback for the Vanderbilt courses
         are different since the courses at Vanderbilt only have
         several dozen students (instead of ~80,000 students), so the
