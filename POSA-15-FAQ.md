@@ -31,7 +31,7 @@
       <p>This MOOC uses a combination of live lectures and recorded
         lectures, so you can watch the videos at a time and a pace
         that is most convenient for you.  The interactive live
-        lectures will be held on Monday mornings at 10am eastern time
+        lectures will be held on Friday mornings at 10am eastern time
         via Google Handout.  These lectures will be recorded,
         post-produced, and then made available for students who aren't
         able to attend the live lectures. </P>
@@ -44,16 +44,16 @@
         released. </P>
 
         <P>Each week for the first eight weeks (starting with Week 1)
-        a programming assignment will be released by Monday (see the
+        a programming assignment will be released by Monday via the
         POSA MOOC <a
         href="https://github.com/douglascraigschmidt/POSA-15/tree/master/assignments">GitHub
-        repository</a> for the assignments). Assignments will be due
+        repository</a>. Assignments will be due
         exactly two weeks from when they are released. Likewise, there
         will be weekly quizzes, released by the middle of each week,
         though their due dates will all be the last day of class so
-        you can take them as time permits (naturally, there won't be
+        you can take them as time permits. There won't be
         any "late dates" for quizzes since they are due the last day
-        of class). </P>
+        of class. </P>
 
         <p>Finally, we'll have periodic "virtual office hours," where
         I'll answer questions from students and lead impromptu
