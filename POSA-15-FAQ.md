@@ -78,11 +78,11 @@
       them helpful and skip them if they aren't helpful to you.  </p>
       </li>
 
-    <li><b>How does this MOOC compare/contrast with courses at
+    <li><b>How do these MOOCs compare/contrast with courses at
         Vanderbilt?</b>
 
-         <p>The material in this MOOC is based on junior and
-        senior-level undergraduate courses we teach at Vanderbilt,
+         <p>The material in these MOOCs are based on junior and
+        senior-level undergraduate courses taught at Vanderbilt,
         such as the <a
         href="http://www.dre.vanderbilt.edu/~schmidt/cs282/">CS
         282</a> and <A HREF="http://www.dre.vanderbilt.edu/~schmidt/cs251">CS 251</a> courses, which focus on teaching mobile software
@@ -91,22 +91,20 @@
         and a practical level (e.g., experience programming Android
         applications using Java, <A HREF="http://www.eclipse.org">Eclipse</A> and/or <a
         href="http://en.wikipedia.org/wiki/Android_Studio">Android
-        Studio</a>, and <A HREF="http://www.gitlab.com">Git</A>). Students in this course are expected to be (1)
+        Studio</a>, and <A HREF="http://www.gitlab.com">Git</A>). Students in the Vanderbilt courses are expected to be (1)
         familiar with Java, Eclipse and/or Android Studio, and source code control
         systems and (2) capable of learning new material without
         significant hand-holding by the teachers and course staff.</p>
 
-        <P>The lecture material in CS 282 and CS 251 are based on the material
-        shown in this MOOC (earlier versions these lectures are
+        <P>There is significant synergy between lecture material in CS 282 and CS 251 and the material presented in these MOOCs (earlier versions these lectures are
         available on my YouTube playlists for <a
         href="http://www.youtube.com/watch?v=lHbIwoevePE&amp;list=PLZ9NgFYEMxp50tvT8806xllaCbd31DpDy">CS
         282 in 2013</a>, <A
         HREF="https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4KSJPUyaQCj7x--NQ6kvcX">CS
-        282 in 2014</a>, and <A HREF="https://www.youtube.com/playlist?list=PLZ9NgFYEMxp7lylj-XC8h1kjatOjbh9ne">CS 251 in 2015</A>). However, the quizzes, programming
+        282 in 2014</a>, and <A HREF="https://www.youtube.com/playlist?list=PLZ9NgFYEMxp7lylj-XC8h1kjatOjbh9ne">CS 251 in 2015</A>). Moreover, each time the material is presented it's improved and extended, so every offering is different.  Moreover, the POSA MOOCs are presented live (see FAQ item #2 above), so students who join via Google Hangout can ask questions in real-time.  Naturally, the quizzes, programming
         assignments, and degree of feedback for the Vanderbilt courses
-        are different since the courses at Vanderbilt only have
-        several dozen students (instead of ~80,000 students), so the
-        assignments are much more challenging and there's
+        are somewhat different from the MOOCs since the Vanderbilt courses have
+        many fewer students (instead of ~80,000 students), which enables
         significantly more personalized guidance and in-depth
         assessments from the teachers and course staff that can't be
         replicated in a MOOC (yet).</p>
