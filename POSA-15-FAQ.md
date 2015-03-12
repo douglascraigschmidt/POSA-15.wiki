@@ -704,10 +704,9 @@
 
         Students who are Safari online book club members should check
         out my LiveLessons courses on <a
-        href="http://www.dre.vanderbilt.edu/~schmidt/LiveLessons/CPiJava">Concurrent
-        Programming in Java</a> <A
+        href="http://www.dre.vanderbilt.edu/~schmidt/LiveLessons/CPiJava">Java Concurrency</a> and <A
         HREF="http://www.dre.vanderbilt.edu/~schmidt/LiveLessons/DPiJava">Design
-        Patterns with Java</a>.  Other useful tutorials on Java
+        Patterns in Java</a>.  Other useful tutorials on Java
         concurrency mechanisms appear <a
         href="http://docs.oracle.com/javase/tutorial/essential/concurrency">here</a>
         and <a
