@@ -43,7 +43,7 @@
         calendar is automatcally updated as the material is
         released. </P>
 
-        <P>Each week for the first four weeks (starting with Week 1)
+        <P>Each week for the first several weeks (starting with Week 1)
         a programming assignment will be released by Monday via the
         POSA MOOC <a
         href="https://github.com/douglascraigschmidt/POSA-15/tree/master/assignments">GitHub
