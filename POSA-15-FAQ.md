@@ -62,17 +62,17 @@
         and uploaded to the Coursera website so you can watch them at
         your convenience.  </p> </li>
 
-    <li><b>What are "Supplemental Lectures"?</b>
+    <li><b>What are "Week 0 Lectures" and "Supplemental Lectures"?</b>
 
-      <p>All the core material in these MOOCs will be presented in
+      <p>All the core material in these MOOCs (starting with the Week 1 lectures) will be presented in
       live lectures, which are automatically recorded and made
       available in the "Video Lectures" portion of the POSA MOOC
-      websites, as discussed in FAQ item #2.  In addition, there will also be
+      websites, as discussed in FAQ item #2.  The Week 0 Lectures are pre-recorded and students are encouraged to view them prior to the official start of the MOOC.  In addition, there will be
       supplemental pre-recorded videos for much of the lecture
       material. These lectures come from various sources, including
-      the lectures from offerings of my Vanderbilt courses on Android (e.g., <A HREF="http://www.dre.vanderbilt.edu/~schmidt/cs282/">CS 282</a> and <A HREF="http://www.dre.vanderbilt.edu/~schmidt/cs251">CS 251</a>) discussed in FAQ
-      item #12 and pre-recorded videos from the 2014 POSA MOOC, which
-      are available at the link provided in FAQ item #27.
+      lectures from pre-recorded videos from the 2014 POSA MOOC (which
+      are available at the link provided in FAQ item #27) and lectures of my Vanderbilt courses on Android (e.g., <A HREF="http://www.dre.vanderbilt.edu/~schmidt/cs282/">CS 282</a> and <A HREF="http://www.dre.vanderbilt.edu/~schmidt/cs251">CS 251</a>, as discussed in FAQ
+      item #12).
       Supplemental lectures are optional, which means that they may or
       may not be "quizzified".  Feel free to watch them if you find
       them helpful and skip them if they aren't helpful to you.  </p>
