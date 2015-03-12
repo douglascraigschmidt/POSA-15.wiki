@@ -160,7 +160,7 @@
         Eclipse and/or Android Studio. If you don't have any Java programming
         background you might consider taking the course <a
         href="https://www.udemy.com/java-tutorial/">Java for Complete
-        Beginners</a>. Likewise, you might also benefit from the <a
+        Beginners</a> and/or watching my videos on Introduction to Java in the <A HREF="https://www.youtube.com/playlist?list=PLZ9NgFYEMxp7lylj-XC8h1kjatOjbh9ne">YouTube playlist</A> for my <A HREF="http://www.dre.vanderbilt.edu/~schmidt/cs251/">CS251</A> course at Vanderbilt. Likewise, you might also benefit from the <a
         href="https://www.coursera.org/course/androidapps101">Creative,
         Serious and Playful Science of Android Apps</a> MOOC, which is
         a novice-friendly introduction to computer science and
