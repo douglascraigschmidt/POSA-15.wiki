@@ -706,7 +706,7 @@
         out my LiveLessons courses on <a
         href="http://www.dre.vanderbilt.edu/~schmidt/LiveLessons/CPiJava">Java Concurrency</a> and <A
         HREF="http://www.dre.vanderbilt.edu/~schmidt/LiveLessons/DPiJava">Design
-        Patterns in Java</a>.  Other useful tutorials on Java
+        Patterns in Java</a>, which also contain source code on my <A HREF="http://www.github.com/douglascraigschmidt/Livelessons">GitHub</A> repository.  Other useful tutorials on Java
         concurrency mechanisms appear <a
         href="http://docs.oracle.com/javase/tutorial/essential/concurrency">here</a>
         and <a
