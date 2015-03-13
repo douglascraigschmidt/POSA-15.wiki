@@ -143,7 +143,7 @@
         descriptions since they provide many relevant tips and
         insights. Likewise, we recommend reading the material pointed
         to by links in the slides, as well as material from the
-        (optional) recommended reading. Naturally, participating in
+        (optional) suggested reading. Naturally, participating in
         the online discussion forum (and ideally, a meetup group if
         one is available in your area) will help make the course
         material more engaging and personalized. Additional
@@ -411,7 +411,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
         information available in the videos, slides, and the URLs
         mentioned in the slides that will help you learn the material
         we cover in this class. For deeper mastery of the material,
-        however, please see the list of "recommended reading" on the
+        however, please see the list of "Suggested Reading" on the
         <a href="https://www.coursera.org/course/posa">POSA course
         webpage</a> for a list of books that are closely related to
         the topics of the course.
