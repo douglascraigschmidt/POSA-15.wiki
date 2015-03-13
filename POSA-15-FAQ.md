@@ -230,7 +230,12 @@
         and/or other students taking this MOOC. Step-by-step
         instructions on how to setup an Android development
         environment using Java, Eclipse and/or Android Studio, and Git are
-        available <A HREF="https://class.coursera.org/posaconcurrency-001/wiki/Installing_and_Using_Software">here</a>.  </p> </li>
+        available <A HREF="https://class.coursera.org/posaconcurrency-001/wiki/Installing_and_Using_Software">here</a>.  </p> 
+
+<p>It's important to read, understand, and follow the Coursera <A HREF="http://help.coursera.org/customer/portal/articles/1220499-forum-code-of-conduct">Forum Code of Conduct</A>. Rants and flames (such as "Android sucks," "Language X is better than Java," "Patterns are bad,"
+or "I hate these lectures") will be ignored and/or removed since they generate much more heat than light and disrupt the learning process.  Moreover, insulting, condescending, disrespectful, or abusive postings will not be tolerated and will result in students being removed from the course.
+</p>
+</li>
 
     <li> <b>How many and what types of programming assignments will
       there be in this MOOC?</b>
@@ -1004,12 +1009,6 @@ free to rename them when you download them.  </p> </li>
 
 <li><b>What is the best way to handle null references in Java?</b>
 <p>There's a good summary of error handling techniques for Java null references <A HREF="http://stackoverflow.com/questions/5991745/java-null-reference-best-practice">here</a>. To avoid cluttering the solutions and distracting from the focus on concurrency and communication, the code examples in the POSA MOOC don't always check for null as thoroughly as production Android code should.  In practice, however, we recommend that you apply consistent handling for null Java references in your code.
-</p>
-</li>
-
-<li><b>What are the expectations and policies for postings on the online discussion forums?</b>
-<p>It's important to read, understand, and follow the Coursera <A HREF="http://help.coursera.org/customer/portal/articles/1220499-forum-code-of-conduct">Forum Code of Conduct</A>. Rants and flames (such as "Android sucks," "Language X is better than Java," "Patterns are bad,"
-or "I hate these lectures") will be ignored and/or removed since they generate much more heat than light and disrupt the learning process.  Moreover, insulting, condescending, disrespectful, or abusive postings will not be tolerated and will result in students being removed from the course.
 </p>
 </li>
 
