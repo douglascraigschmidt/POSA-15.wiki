@@ -238,7 +238,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
     <li> <b>How many and what types of programming assignments will
       there be in this MOOC?</b>
 
-      <P>We'll have ~4 programming assignments in each of the POSA
+      <P>We'll have 3-4 programming assignments in each of the POSA
         MOOCs. All the source code examples and skeletons for the
         programming assignments will be available in this <a
         href="https://github.com/douglascraigschmidt/POSA-15/">GitHub
@@ -627,8 +627,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
     <li><b>How will the programming assignments be submitted and
         assessed?</b>
 
-      <p>By Monday of each week for the first 4 weeks (starting with
-        Week 1) a programming assignment will be released via <a
+      <p>Programming assignments will be released via <a
         href="https://github.com/douglascraigschmidt/POSA-15/tree/master/assignments">GitHub</a>
         (we are also releasing previews of the assignments on GitHub
         as we finish them, so if you don't see an assignment posted on
@@ -636,26 +635,13 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
         assignment will be due exactly two weeks from when it is
         released. Since we don't have the time or staffing resources
         to create entirely auto-graded programming assignments, we'll
-        use the following hybrid assessment method for most of the
-        assignments: </p>
-
-      <ul> <li><p>Auto-assessments, which will be performed via
-        automated JUnit or Robotium regression tests supplied with
-        each programming assignment. Students can run these regression
-        tests locally on their computers to ensure their solutions
-        work "correctly" prior to submitting them.  Naturally, passing
-        these tests doesn't guarantee a 100% correct solution since
-        it's beyond the capabilities of JUnit or Robotium to ensure
-        properties of concurrent and networked programs. </p> </li>
-
-        <li><p>Peer assessment, which will involve having five other
-        students in the MOOC compile/run the automated JUnit
-        regression tests on the submitted solutions to ensure that the
+        use peer assessment, which will involve having five other
+        students in the MOOC compile/run the submitted solutions to ensure that the
         solution actually produces the expected output (i.e., isn't
         "faked") and to check other properties of a correct solution
         that may not be correctly assessed by the automated regression
         tests, which aren't always 100% accurate for concurrent
-        programs.</p></li> </ul>
+        programs.</p>
 
       <p>As the assignments are released (and prior to their due date)
         we'll use the Coursera Peer Assessment mechanism to do the
