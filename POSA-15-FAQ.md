@@ -196,9 +196,7 @@
         pertinent information on a topic that we can't cover in our
         videos, we provide links in the PDF versions of the slides
         that students can download from the MOOC Video
-        Lectures pages or from the 2014 POSA MOOC <a
-        href="https://share.coursera.org/wiki/index.php/Posa-002:Main">wiki</a>
-        maintained by students. These links point to material on the
+        Lectures pages. These links point to material on the
         web so that students can read as their interests and time
         permits. Following up on all the links is a rewarding, albeit
         time consuming task.  In fact, we term these videos "<a
@@ -432,7 +430,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
         build tool (such as <a
         href="https://code.google.com/p/maven-android-plugin/">Maven</a>)
         you'll need to enlist the help of other students on the online
-        discussion forum and/or the POSA MOOC <a href="">Wiki</a>.
+        discussion forum.
         </p> </li>
 
     <li><b>Where can students learn more about patterns and
@@ -677,8 +675,8 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
         and/or consolidated into a single convenient location?</b>
 
       <p>Students in the POSA MOOC are crowd-sourcing the links from
-        all the lecture slides and adding them to the <a href="">POSA
-        wiki</a>, so please contribute to this effort. All the lecture
+        all the lecture slides and adding them to the POSA
+        wiki, so please contribute to this effort. All the lecture
         slides will be available in PDF form after the videos have
         been uploaded to the Coursera POSA MOOC websites each week, so
         you can also access the links that way. Note that the
