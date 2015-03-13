@@ -1059,9 +1059,9 @@ will be no extra assignments.  </p> </li>
         </ul>
     </li>
 
-<li> <b>Why has the MOOCs in the MoCCA Specialization been split into multiple courses?</b>
+<li> <b>Why have the MOOCs in the MoCCA Specialization been split into multiple courses?</b>
 
-      <p>Each of the original three MOOCs in the Mobile Cloud Computing with Android (MoCCA) Specialization have been split into multiple courses, e.g., there are a total of six MOOCs (plus the Capstone course) in the latest Specialization instead of the three MOOCs in the first offering of the Specialization. The motivations for this change are to 
+      <p>Each of the original three MOOCs in the Mobile Cloud Computing with Android (MoCCA) Specialization have been split into multiple courses, so there are now a total of six MOOCs (plus the Capstone course) in the latest Specialization instead of the three MOOCs in the first offering of the Specialization. The motivations for this change are to 
 <ul>
 <li> Provide greater flexibility in terms of scheduling, e.g., so instructors and students don't need to devote 8-10 weeks to a single MOOC without any breaks and <p>
 <li> Make it easier to reorganize the content of the lectures to convey the material more effectively over the entire Specialization.
