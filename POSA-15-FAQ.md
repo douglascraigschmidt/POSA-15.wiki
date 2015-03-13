@@ -602,10 +602,8 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
         deadlines. However, students who unable to do the assignments
         in the allotted time frame should consider "auditing" the POSA
         MOOC for this offering and then take it again if/when it's
-        offered again in the future. Please see item #29 in the FAQ at
-        <a
-        href="http://www.coursera.org/course/posa">http://www.coursera.org/course/posa</a>
-        for more thoughts on if/when these MOOCs may be offered again.
+        offered again in the future. Please see item #29 in this FAQ 
+        for more information on if/when these MOOCs may be offered again.
         </p> </li>
 
     <li><b>How closely aligned will the
