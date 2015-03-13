@@ -266,10 +266,10 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
         based on the scripts we used to record them
         originally. Likewise, you can enable "captions" via the
         YouTube player to view subtitles at my <a
-        href="https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4tbiFYip6tDNIEBRUDyPQK&amp;feature=mh_lolz"
+        href="https://www.youtube.com/channel/UCt-Wvc_ojTzGLpjhruIXYSw/playlists"
         title="Link:
-        https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4tbiFYip6tDNIEBRUDyPQK&amp;feature=mh_lolz">YouTube
-        playlist</a>. In addition, downloading PDF versions of the
+        https://www.youtube.com/channel/UCt-Wvc_ojTzGLpjhruIXYSw/playlists">YouTube
+        playlists</a>. In addition, downloading PDF versions of the
         slides and reviewing them prior to watching the videos may aid
         with comprehension. </P>
 
