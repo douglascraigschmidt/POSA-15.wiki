@@ -230,7 +230,7 @@
         environment using Java, Eclipse and/or Android Studio, and Git are
         available <A HREF="https://class.coursera.org/posaconcurrency-001/wiki/Installing_and_Using_Software">here</a>.  </p> 
 
-<p>It's important to read, understand, and follow the Coursera <A HREF="http://help.coursera.org/customer/portal/articles/1220499-forum-code-of-conduct">Forum Code of Conduct</A>. Rants and flames (such as "Android sucks," "Language X is better than Java," "Patterns are bad,"
+<p>Before posting on the forums, it's important to read, understand, and follow the Coursera <A HREF="http://help.coursera.org/customer/portal/articles/1220499-forum-code-of-conduct">Forum Code of Conduct</A>. Rants. In particular, flames (such as "Android sucks," "Language X is better than Java," "Patterns are bad,"
 or "I hate these lectures") will be ignored and/or removed since they generate much more heat than light and disrupt the learning process.  Moreover, insulting, condescending, disrespectful, or abusive postings will not be tolerated and will result in students being removed from the course.
 </p>
 </li>
