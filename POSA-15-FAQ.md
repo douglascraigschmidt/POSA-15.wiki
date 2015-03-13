@@ -860,9 +860,8 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
       </p>
     </li>
 
-    <li><b>The programming assignments are too easy - are there other
-        programs we can write to get experience with more advanced
-        Android concurrency and communication mechansisms?</b>
+    <li><b>Are there other programs students can write to get experience with more advanced
+        Android concurrency and communication mechanisms if they find the programming assignments too easy?</b>
 
       <p>If you get bored with these programming assignments and want to try
         writing more interesting programs you have several options:
