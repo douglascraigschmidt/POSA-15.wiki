@@ -399,12 +399,10 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
     <li> <b>When will the course material be made available each
         week?</b>
 
-      <p>All the course material (e.g., supplemental lectures,
-        quizzes, programming assignments, etc.), for each week will be
-        made available three days early (i.e., by Fridays) by 9am
-        eastern time (2pm UTC/GMT) so that students can watch and read
+      <p>We will strive to make the course material (e.g., supplemental lectures,
+        quizzes, programming assignments, etc.), for each week available three days early (i.e., by Fridays) by 9am eastern time (2pm UTC/GMT) so that students can watch and read
         the material over the weekend prior to the beginning of the
-        next week.  </P> </li>
+        next week.  Note, however, that it's not always possible to achieve this goal due to other constraints and commitments.</P> </li>
     
     <li>
       <b>Is there a required textbook?</b>
