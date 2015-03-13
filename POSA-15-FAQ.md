@@ -620,7 +620,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
         particular sequence, so inter-MOOC dependencies will be
         minimized.  </p> </li>
 
-    <li><b>How will the programming assignments be submitted and
+    <li><b>How will the programming assignments be obtained, submitted, and
         assessed?</b>
 
       <p>Programming assignments will be released via <a
