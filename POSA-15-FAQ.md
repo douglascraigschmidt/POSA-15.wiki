@@ -1075,4 +1075,9 @@ will be no extra assignments.  </p> </li>
 
       <p>Part 2 has ~30 minutes worth of coverage on topics pertaining to concurrency in Android.  Part 3 has ~6 hours worth of coverage on these topics. It's therefore <EM>much</EM> more in-depth, focusing on the patterns, frameworks, and best-practices of writing concurrent programs in Android.  In addition to showing how to write concurrent Android applications, we'll also walk through the source code implementing the concurrency frameworks provided by Android itself.  Moreover, there will be multiple programming assignments that will provide learners with opportunities to practice developing non-trivial concurrent Android applications.</p>
 
+<li> <b>Is there a way to get the Android Virtual Device (AVD) emulator to run faster?</b>
+
+      <p>If you run on an Intel-based development machine we recommend you install the Intel <A HREF="https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager">Hardware Accelerated Execution Manager (HAXM)</A>, which greatly speeds up the performance of the AVD emulator.</p>
+
+
   </ol> 
