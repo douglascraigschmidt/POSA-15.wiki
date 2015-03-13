@@ -350,7 +350,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
          Certificate with Distinction" to be eligible for the MoCCA Capstone. Students who take subsequent offerings of the MoCCA Specialization need only achieve a "Verified Certificate" to be eligible for the MoCCA Capstone since subsequent offerings of the MoCCA Specialization require all students who achieve a "Verified Certificate" to complete the programming assignments successfully.
         </P> </li>
 
-<li><b>Do students who took the previous versions of MoCCA Specialization in 2014 need to retake them to continue with subsequent MoCCA Specialization series?</b> <p>If you have already earned a Verified Certificate with Distinction in any of the 2014 offerings of MOOCs in the MoCCA Specialization you do not need to retake the corresponding pair(s) of new MOOCs again to continue towards the MoCCA Specialization certificate and final project in 2015. Please consult the <a href="https://courserahelp.zendesk.com/hc/en-us/articles/201223289-Specializations">Specializations Help Center</a> or contact the <a href="https://courserahelp.zendesk.com/hc/en-us/requests/new?ticket_form_id=19009">Coursera support team</a> if you are not sure whether you qualify.</P></li>
+<li><b>Do students who took the previous offering of MoCCA Specialization in 2014 need to retake them to continue with subsequent MoCCA Specialization series?</b> <p>If you have already earned a Verified Certificate with Distinction in any of the 2014 offerings of MOOCs in the MoCCA Specialization you do not need to retake the corresponding pair(s) of new MOOCs again to continue towards the MoCCA Specialization certificate and final project in 2015. Please consult the <a href="https://courserahelp.zendesk.com/hc/en-us/articles/201223289-Specializations">Specializations Help Center</a> or contact the <a href="https://courserahelp.zendesk.com/hc/en-us/requests/new?ticket_form_id=19009">Coursera support team</a> if you are not sure whether you qualify.</P></li>
 
     <li> <b>What is a "trans-institutional MOOC Specialization"?</b>
 
@@ -493,12 +493,12 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
         href="https://www.youtube.com/watch?v=U8GBXvdmHT4">here</a>.
         </p> </li>
 
-    <li> <b>How will the 2015 version of the POSA MOOCs differ from 
-        previous versions?</b>
+    <li> <b>How will the 2015 offering of the POSA MOOCs differ from 
+        previous offerings?</b>
 
       <p>Alhough the 2015 POSA MOOC will cover many of the same
         patterns (plus new ones), it will be different than previous
-        versions in other respects. For example, the 2015 POSA MOOC
+        offerings in other respects. For example, the 2015 POSA MOOC
         won't cover some of the more "abstract" topics we discussed in
         the 2013 POSA MOOC. For example, we won't have (new) videos on
         pattern relationships (e.g., pattern sequences, pattern
@@ -586,9 +586,8 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
         relative to the top-level source directory and typically start
         with the bionic, dalvik, frameworks, libcore, or packages
         pathname prefixes. The source code shown for more examples is
-        based on Android 4.0, which is the so-called "Ice Cream
-        Sandwich" release. The code we examine, however, should be
-        largely the same in later versions of Android, as well.  </p>
+        based on Android 5.x, which is the so-called "Lollipop" release. The code we examine, however, should be
+        largely the same in other versions of Android, as well.  </p>
         </li>
 
     <li><b>Will there be much flexibility in the schedule of deadlines
