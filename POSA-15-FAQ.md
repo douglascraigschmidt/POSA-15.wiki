@@ -381,7 +381,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
         the POSA MOOC or can students take the POSA MOOC without
         taking his course?</b>
 
-      <p> It's not required to have taken Prof. Porter's MOOC on <a
+      <p> It's not required to have taken Prof. Porter's MOOCs on <a
         href="https://www.coursera.org/course/android">Programming
         Mobile Applications for Android Handheld Systems</a>. If you
         just want to take some of the courses in this sequence--or
