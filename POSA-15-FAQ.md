@@ -92,7 +92,7 @@
         applications using Java, <A HREF="http://www.eclipse.org">Eclipse</A> and/or <a
         href="http://en.wikipedia.org/wiki/Android_Studio">Android
         Studio</a>, and <A HREF="http://www.gitlab.com">Git</A>). Students in the Vanderbilt courses are expected to be (1)
-        familiar with Java, Eclipse and/or Android Studio, and source code control
+        familiar with Java, Eclipse, and source code control
         systems and (2) capable of learning new material without
         significant hand-holding by the teachers and course staff.</p>
 
@@ -118,7 +118,7 @@
         senior-level undergraduate students at Vanderbilt. This
         material is intended for self-motivated students who
         <ul>
-        <li> Know Java, Eclipse and/or Android Studio, and Git (or can learn them quickly on
+        <li> Know Java, Eclipse, and Git (or can learn them quickly on
         their own) 
         <li> Want to understand both the concepts and
         practice of developing mobile software applications and services
@@ -153,11 +153,11 @@
         </li>
 
     <li> <b>Can students take this course if they have little/no prior
-      experience programming Android and/or Java in Eclipse and/or Android Studio?</b>
+      experience programming Android and/or Java in Eclipse?</b>
 
       <p>Our course assumes that students are comfortable programming
         in Java and have some experience programming Android apps in
-        Eclipse and/or Android Studio. If you don't have any Java programming
+        Eclipse. If you don't have any Java programming
         background you might consider taking the course <a
         href="https://www.udemy.com/java-tutorial/">Java for Complete
         Beginners</a> and/or watching my videos on Introduction to Java in the <A HREF="https://www.youtube.com/playlist?list=PLZ9NgFYEMxp7lylj-XC8h1kjatOjbh9ne">YouTube playlist</A> for my <A HREF="http://www.dre.vanderbilt.edu/~schmidt/cs251/">CS251</A> course at Vanderbilt. Likewise, you might also benefit from the <a
@@ -223,11 +223,11 @@
         to know the students in the MOOC so the learning environment
         will be more like a face-to-face course. Due to extremely
         limited course staffing resources, questions about installing
-        or using Eclipse, Android Studio, Git,the Android emulator,
+        or using Eclipse, Git, the Android Virtual Device emulator,
         debugger, etc. will need to be addressed by Community TAs
         and/or other students taking this MOOC. Step-by-step
         instructions on how to setup an Android development
-        environment using Java, Eclipse and/or Android Studio, and Git are
+        environment using Java, Eclipse, and Git are
         available <A HREF="https://class.coursera.org/posaconcurrency-001/wiki/Installing_and_Using_Software">here</a>.  </p> 
 
 <p>Before posting on the forums, it's important to read, understand, and follow the Coursera <A HREF="http://help.coursera.org/customer/portal/articles/1220499-forum-code-of-conduct">Forum Code of Conduct</A>. Rants. In particular, flames (such as "Android sucks," "Language X is better than Java," "Patterns are bad,"
@@ -422,12 +422,11 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
         Android and Java environment to run the examples and complete
         the programming assignments?</b>
 
-      <P>Programming assignments for the POSA MOOCs will use the Eclipse and/or Android Studio-based Android
-        development environment.  Step-by-step instructions on how to setup the software development environment is
-        available <a href="https://class.coursera.org/posaconcurrency-001/wiki/Installing_and_Using_Software">here</a>.  If you're using a different development environment or want to use a different
-        build tool (such as <a
+      <P>Programming assignments for the POSA MOOCs will use the Eclipse Android
+        Development Tool (ADT) environment.  Step-by-step instructions on how to setup the software development environment is
+        available <a href="https://class.coursera.org/posaconcurrency-001/wiki/Installing_and_Using_Software">here</a>.  If you're using a different development environment (such as Android Studio) or a different build tool (such as <a
         href="https://code.google.com/p/maven-android-plugin/">Maven</a>)
-        you'll need to enlist the help of other students on the online
+        you'll need to enlist the help of the Community TAs and other students on the online
         discussion forum.
         </p> </li>
 
@@ -1086,6 +1085,10 @@ will be no extra assignments.  </p> </li>
 <li> <b>Is there a way to get the Android Virtual Device (AVD) emulator to run faster?</b>
 
       <p>If you run on an Intel-based development machine we recommend you install the Intel <A HREF="https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager">Hardware Accelerated Execution Manager (HAXM)</A>, which greatly speeds up the performance of the AVD emulator.</p>
+
+<li> <b>Can Android Studio be used as the development environment for the POSA MOOCs?</b>
+
+      <p>You're welcome to use Android Studio as your development environment.  However, all assignments submitted for peer grading <em>must</em> work with Eclipse since the <A HREF="http://www.surelogic.com/">SureLogic</A> analysis tools we plan on using for these MOOCs only work with Eclipse at this point.</p>
 
 
   </ol> 
