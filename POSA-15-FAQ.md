@@ -92,9 +92,7 @@
         development at both a conceptual level (e.g., an understanding
         of software patterns, object-oriented design, and frameworks)
         and a practical level (e.g., experience programming Android
-        applications using Java, <A HREF="http://www.eclipse.org">Eclipse</A> and/or <a
-        href="http://en.wikipedia.org/wiki/Android_Studio">Android
-        Studio</a>, and <A HREF="http://www.gitlab.com">Git</A>). Students in the Vanderbilt courses are expected to be (1)
+        applications using Java, <A HREF="http://www.eclipse.org">Eclipse</A>, and <A HREF="http://www.gitlab.com">Git</A>). Students in the Vanderbilt courses are expected to be (1)
         familiar with Java, Eclipse, and source code control
         systems and (2) capable of learning new material without
         significant hand-holding by the teachers and course staff.</p>
@@ -422,7 +420,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
         the programming assignments?</b>
 
       <P>Programming assignments for the POSA MOOCs will use the Eclipse Android
-        Development Tool (ADT) environment.  Step-by-step instructions on how to setup the software development environment is
+        Development Tool (ADT) environment.  Instructions on how to setup the software development environment is
         available <a href="https://class.coursera.org/posaconcurrency-001/wiki/Installing_and_Using_Software">here</a>.  If you're using a different development environment (such as Android Studio) or a different build tool (such as <a
         href="https://code.google.com/p/maven-android-plugin/">Maven</a>)
         you'll need to enlist the help of the Community TAs and other students on the online
@@ -451,9 +449,9 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
       <p>The following software is required for these MOOCs:
 
       <ul>
-      <li> Android version 5.x (e.g., API version 21 or 22), also known as "Lollipop"</li>
-      <li> Java 7</li>
-      <li> Eclipse Juno version or later (e.g., Kepler or Luna) </li>
+      <li> Android version 5.x (e.g., API version 21 or 22), also known as "Lollipop".</li>
+      <li> Java 7.</li>
+      <li> Eclipse Juno version or later (e.g., Kepler or Luna). See FAQ item #13 for information on using Android Studio. </li>
       </ul>
 
       <p>In addition, Coursera recommends using the Chrome and Firefox
