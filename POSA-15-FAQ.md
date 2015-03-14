@@ -448,12 +448,20 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
         Patterns in Java</a> video training series that covers the
         "Gang-of-Four" design patterns.  </p> </li>
 
-    <li><b>Which web browsers are recommended</b>
+    <li><b>Which versions of software are required for these MOOCs</b>
 
-      <p>Coursera recommends using the Chrome and Firefox
+      <p>The following software is required for these MOOCs:
+
+      <ul>
+      <li> Android version 5.x (e.g., API version 21 or 22), also known as "Lollipop"</li>
+      <li> Java 7</li>
+      <li> Eclipse Juno version or later (e.g., Kepler or Luna) </li>
+      </ul>
+
+      <p>In addition, Coursera recommends using the Chrome and Firefox
         browsers. There's also a <a
         href="http://help.coursera.org/customer/portal/articles/1364448-mobile-faq">mobile
-        app</a> for Coursera MOOC, as well.  </p> </li>
+        app</a> for Coursera MOOC, as well.  </p> 
 
     <li><b>Can students use programming language [X] for the
         course?</b>
