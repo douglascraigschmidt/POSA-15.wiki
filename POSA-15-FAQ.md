@@ -169,7 +169,9 @@
         a novice-friendly introduction to computer science and
         programming Android-apps for smart-phones and tablets. No
         prior programming knowledge is necessary for that
-        MOOC. Naturally, we recommend that you take Professor Adam
+        MOOC. <p>
+
+        Naturally, we recommend that you take Professor Adam
         Porter's MOOC <a
         href="https://www.coursera.org/course/android">Programming
         Mobile Applications for Android Handheld Systems</a> since his
