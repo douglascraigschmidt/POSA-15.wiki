@@ -63,7 +63,7 @@
         <p>We will hold periodic "Virtual Office Hours" (VOH), where
         I'll answer questions from students and lead impromptu
         discussions with students live via Google Hangout and
-        YouTube. See FAQ item #23 for more information on VOH.</p> </li>
+        YouTube. See FAQ item #13 for more information on VOH.</p> </li>
 
     <li><b>What are "Week 0 Lectures" and "Supplemental Lectures"?</b>
 
@@ -741,7 +741,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
       <ul> <li><p>The POSA MOOC course staff will not be able to
         provide individual feedback on student assignments, though we
         will present our solutions to the assignments in the weekly
-        "Virtual Office Hours" described in FAQ item #23. If you run into problems feel free to post your buggy code to the
+        "Virtual Office Hours" described in FAQ item #13. If you run into problems feel free to post your buggy code to the
         appropriate assignment discussion forum so that other students
         can provide you tips on fixing your bugs.  Please don't post
         working solutions to the discussion forum, however, since that
