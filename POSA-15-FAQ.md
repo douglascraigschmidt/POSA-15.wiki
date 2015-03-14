@@ -448,7 +448,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
         Patterns in Java</a> video training series that covers the
         "Gang-of-Four" design patterns.  </p> </li>
 
-    <li><b>Which versions of software are required for these MOOCs</b>
+    <li><b>Which versions of software are required for the POSA MOOCs</b>
 
       <p>The following software is required for these MOOCs:
 
@@ -459,7 +459,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
       </ul>
 
       <p>In addition, Coursera recommends using the Chrome and Firefox
-        browsers. There's also a <a
+        browsers to view the course material. There's also a <a
         href="http://help.coursera.org/customer/portal/articles/1364448-mobile-faq">mobile
         app</a> for Coursera MOOC, as well.  </p> 
 
