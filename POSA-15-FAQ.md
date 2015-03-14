@@ -451,7 +451,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
       <ul>
       <li> Android version 5.x (e.g., API version 21 or 22), also known as "Lollipop".</li>
       <li> Java 7.</li>
-      <li> Eclipse Juno version or later (e.g., Kepler or Luna). See FAQ item #13 for information on using Android Studio. </li>
+      <li> Eclipse Juno version or later (e.g., Kepler or Luna). See FAQ item #19 for information on using Android Studio. </li>
       </ul>
 
       <p>In addition, Coursera recommends using the Chrome and Firefox
