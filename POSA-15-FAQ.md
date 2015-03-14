@@ -242,8 +242,8 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
       there be in this MOOC?</b>
 
       <P>We'll have 3-4 programming assignments in each of the POSA
-        MOOCs. All the source code examples and skeletons for the
-        programming assignments will be available in this <a
+        MOOCs. The assignments will vary for each MOOC offering, but in general they involve applying Android concurrency frameworks to do things like implement an app to download, store, and display images; implement an app that prints "ping" and "pong" successively in different threads; and implement a concurrent version of the “Daily Selfie” app from Prof. Porter's MOOC. All source code examples and skeletons for the
+        programming assignments are available in this <a
         href="https://github.com/douglascraigschmidt/POSA-15/">GitHub
         repository</a>.  </p> </li>
 
