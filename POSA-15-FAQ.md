@@ -397,11 +397,10 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
         services, as well as their integration into the cloud.  </p>
         </li>
 
-    <li> <b>When will the course material be made available each
-        week?</b>
+  <li> <b>Can Android Studio be used as the development environment for the POSA MOOCs?</b>
 
-      
-    
+      <p>You're welcome to use Android Studio as your personal development environment.  However, all assignments submitted for peer grading <em>must</em> work with Eclipse since the <A HREF="http://www.surelogic.com/">SureLogic</A> analysis tools we plan on using for these MOOCs only work with Eclipse at this point.</p>
+
     <li>
       <b>Is there a required textbook?</b>
 
@@ -1080,10 +1079,6 @@ will be no extra assignments.  </p> </li>
 <li> <b>Is there a way to get the Android Virtual Device (AVD) emulator to run faster?</b>
 
       <p>If you run on an Intel-based development machine we recommend you install the Intel <A HREF="https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager">Hardware Accelerated Execution Manager (HAXM)</A>, which greatly speeds up the performance of the AVD emulator.</p>
-
-<li> <b>Can Android Studio be used as the development environment for the POSA MOOCs?</b>
-
-      <p>You're welcome to use Android Studio as your development environment.  However, all assignments submitted for peer grading <em>must</em> work with Eclipse since the <A HREF="http://www.surelogic.com/">SureLogic</A> analysis tools we plan on using for these MOOCs only work with Eclipse at this point.</p>
 
 
   </ol> 
