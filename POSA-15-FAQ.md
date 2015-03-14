@@ -44,7 +44,7 @@
         released. </P>
 
         <P>Each week for the first several weeks (starting with Week 1)
-        a programming assignment will be released by Monday via the
+        a programming assignment will be released via the
         POSA MOOC <a
         href="https://github.com/douglascraigschmidt/POSA-15/tree/master/assignments">GitHub
         repository</a>. Assignments will be due
@@ -53,14 +53,17 @@
         though their due dates will all be the last day of class so
         you can take them as time permits. There won't be
         any "late dates" for quizzes since they are due the last day
-        of class. </P>
+        of class. </P> 
 
-        <p>Finally, we'll have periodic "virtual office hours," where
+       <p>We will strive to make the course material (e.g., supplemental lectures,
+        quizzes, programming assignments, etc.), for each week available three days early (i.e., by Fridays) by 9am eastern time (2pm UTC/GMT) so that students can watch and read
+        the material over the weekend prior to the beginning of the
+        next week.  Note, however, that it's not always possible to achieve this goal due to other constraints and commitments.</P> </li>
+
+        <p>We will hold periodic "Virtual Office Hours" (VOH), where
         I'll answer questions from students and lead impromptu
         discussions with students live via Google Hangout and
-        YouTube. All these virtual office hours will also be recorded
-        and uploaded to the Coursera website so you can watch them at
-        your convenience.  </p> </li>
+        YouTube. See FAQ item #23 for more information on VOH.</p> </li>
 
     <li><b>What are "Week 0 Lectures" and "Supplemental Lectures"?</b>
 
@@ -298,24 +301,22 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
 
     <li><b>What are "Virtual Office Hours"?</b>
 
-      <p>"Virtual Office Hours" provide an opportunity for instructors
+      <p>"Virtual Office Hours" (VOH) provide an opportunity for instructors
         to interact in real-time with students once a week on
         questions about material covered in the video lectures,
         quizzes, and programming assignments. Google Hangout on the
-        Air and YouTube are used as the means to engage with students.
-        There are YouTube playlists containing Virtual Office Hours
-        videos for the <a
+        Air and YouTube are used as the means to engage with students in VOH. There are YouTube playlists containing VOH videos for the <a
         href="https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4IcAmAvXPU794VydFkzKeF"">2013</a>
         and <A
         HREF="https://www.youtube.com/playlist?list=PLZ9NgFYEMxp6CV41KZwZGLHo1gD7nbH-l">2014</A>
         POSA MOOCs. <P>
 
-        Google Handout automatically records the office hour
-        discussions, which are then uploaded to the POSA MOOC website
-        so students can view them offline if they can't make it to the
-        live events. Likewise, any questions post to the discussion
-        forum on Virtual Office Hours discussion forums will be
-        answered during the session.  </p> </li>
+        All VOH sessions will be recorded, captioned, and uploaded to the Coursera website so students can watch 
+        them at their convenience offline if they can't make it to the
+        live VOH events. Likewise, any questions post to the VOH discussion forums will be
+        answered during the sessions.  See <a
+        href="http://www.dre.vanderbilt.edu/~schmidt/PDF/POSA-MOOC.pdf">this
+        paper</a> for more information on VOH. </p> </li>
     
     <li><b>Will there be a Statement of Accomplishment for students
         who complete this class?</b>
@@ -399,10 +400,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
     <li> <b>When will the course material be made available each
         week?</b>
 
-      <p>We will strive to make the course material (e.g., supplemental lectures,
-        quizzes, programming assignments, etc.), for each week available three days early (i.e., by Fridays) by 9am eastern time (2pm UTC/GMT) so that students can watch and read
-        the material over the weekend prior to the beginning of the
-        next week.  Note, however, that it's not always possible to achieve this goal due to other constraints and commitments.</P> </li>
+      
     
     <li>
       <b>Is there a required textbook?</b>
@@ -743,10 +741,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
       <ul> <li><p>The POSA MOOC course staff will not be able to
         provide individual feedback on student assignments, though we
         will present our solutions to the assignments in the weekly
-        "virtual office hours" (see <a
-        href="http://www.dre.vanderbilt.edu/~schmidt/PDF/POSA-MOOC.pdf">this
-        paper</a> for more information on virtual office hours). If
-        you run into problems feel free to post your buggy code to the
+        "Virtual Office Hours" described in FAQ item #23. If you run into problems feel free to post your buggy code to the
         appropriate assignment discussion forum so that other students
         can provide you tips on fixing your bugs.  Please don't post
         working solutions to the discussion forum, however, since that
