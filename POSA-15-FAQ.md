@@ -94,7 +94,7 @@
         applications using Java, <A HREF="http://www.eclipse.org">Eclipse</A>, and <A HREF="http://www.gitlab.com">Git</A>). Students in the Vanderbilt courses are expected to be (1)
         familiar with Java, Eclipse, and source code control
         systems and (2) capable of learning new material without
-        significant hand-holding by the teachers and course staff.</p>
+        significant hand-holding by the teaching staff.</p>
 
         <P>There is significant synergy between lecture material in CS 282 and CS 251 and the material presented in these MOOCs (earlier versions these lectures are
         available on my YouTube playlists for <a
@@ -106,7 +106,7 @@
         are somewhat different from the MOOCs since the Vanderbilt courses have
         many fewer students (instead of ~80,000 students), which enables
         significantly more personalized guidance and in-depth
-        assessments from the teachers and course staff that can't be
+        assessments from the teaching staff that can't be
         replicated in a MOOC (yet).</p>
 
     </li>
@@ -212,19 +212,19 @@
         FAQ instead.</p>
     </li>
 
-    <li> <b>What is the course staff policy for monitoring and
+    <li> <b>What is the teaching staff policy for monitoring and
       answering discussion forum threads and questions?</b>
 
-      <p>The course staff will endeavor to reply to thoughtful
+      <p>The teaching staff will endeavor to reply to thoughtful
         technical questions as time permits. Often, the responses will
         point to other resources (such as this FAQ or to video
         lectures) so that students can learn the details of the
         solutions on their own, which is more effective
         pedagogically. Questions posted anonymously will receive
-        little/no attention from the course staff since we want to get
+        little/no attention from the teaching staff since we want to get
         to know the students in the MOOC so the learning environment
         will be more like a face-to-face course. Due to extremely
-        limited course staffing resources, questions about installing
+        limited teaching staffing resources, questions about installing
         or using Eclipse, Git, the Android Virtual Device emulator,
         debugger, etc. will need to be addressed by Community TAs
         and/or other students taking this MOOC. Step-by-step
@@ -589,8 +589,8 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
       <p>There will be <EM>no</EM> flexibility in the schedule or
         partial credit for the programming assignments since this
         causes chaos with the peer grading system and greatly
-        increases the load on the course staff. The "course staff" is
-        very small, so we have no spare time to keep track of flexible
+        increases the load on the teaching staff, which is
+        very small and has no spare time to keep track of flexible
         deadlines. However, students who unable to do the assignments
         in the allotted time frame should consider "auditing" the POSA
         MOOC for this offering and then take it again if/when it's
@@ -726,8 +726,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
         instructors teach at Vanderbilt and the University of
         Maryland.  In particular: </p>
 
-      <ul> <li><p>The POSA MOOC course staff will not be able to
-        provide individual feedback on student assignments, though we
+      <ul> <li><p>The POSA MOOC teaching staff will not provide individual feedback on student assignments, though we
         will present our solutions to the assignments in the weekly
         "Virtual Office Hours" described in FAQ item #13. If you run into problems feel free to post your buggy code to the
         appropriate assignment discussion forum so that other students
@@ -742,7 +741,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
         will be missed due to unforeseen circumstances, assignments
         will be modified after they are released, etc.</li></ul><p>Due
         to the massive number of students--coupled with the very
-        limited course staff--it's unfortunately sometimes the case
+        limited teaching staff--it's unfortunately sometimes the case
         that the instructors won't be able to "make it right" in a
         manner that makes everyone happy. In these situations, our
         goal is to maximize the opportunity for as many students as
