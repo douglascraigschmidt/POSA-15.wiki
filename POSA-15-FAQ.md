@@ -489,25 +489,6 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
     <li> <b>How will the 2015 offering of the POSA MOOCs differ from 
         previous offerings?</b>
 
-      <p>Alhough the 2015 POSA MOOC will cover many of the same
-        patterns (plus new ones), it will be different than previous
-        offerings in other respects. For example, the 2015 POSA MOOC
-        won't cover some of the more "abstract" topics we discussed in
-        the 2013 POSA MOOC. For example, we won't have (new) videos on
-        pattern relationships (e.g., pattern sequences, pattern
-        languages, etc.), general discussions of frameworks, design
-        dimensions of concurrency and networking, overview of
-        middleware stacks, etc., since (1) that's outside the scope of
-        Android and (2) we already have those videos available in the
-        <a href="https://class.coursera.org/posa-001">2013 POSA
-        archives</a>, so you can rewatch the older videos for more
-        information on the themes of object-oriented software
-        patterns, frameworks, and design dimensions. The 2015 POSA
-        MOOC covers many POSA and GoF patterns addressed in Section 3
-        of the 2013 POSA MOOC, though they'll be presented in the
-        context of Java and Android instead of C++ and ACE.  </p>
-        </li>
-
         <P>The material from the earlier POSA MOOCs is available as follows:
 
         <ul>
@@ -522,14 +503,25 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
 
         <li><b>2013 POSA MOOC</b> -- All the video lectures,
         assignments, quizzes, and discussion forum postings from the
-        2013 offering of the POSA MOOC is available <a
-        href="https://class.coursera.org/posasoftware-001/lecture/index">here</a>,
-        though you may need to register first at <a
+        2013 offering of the POSA MOOC are available <a
+        href="https://class.coursera.org/posasoftware-001/lecture/index">here</a> so you can rewatch the older videos for more
+        information on the themes of object-oriented software
+        patterns, frameworks, and design dimensions.  To access this material you may need to register first at <a
         href="https://www.coursera.org/course/posasoftware">this
         link.</a> A summary of the 2013 POSA MOOC is also available <a
-        href="http://www.dre.vanderbilt.edu/~schmidt/Coursera/spring-2013-posa.html">here</a>.</LI>
+        href="http://www.dre.vanderbilt.edu/~schmidt/Coursera/spring-2013-posa.html">here</a>. </LI>
         </ul><p>
     </p>
+      <p>Although the 2015 POSA MOOC covers some of the same topics as these previous MOOCs, it will differ in several respects. For example, the 2015 POSA MOOC
+        won't cover some of the more "abstract" topics we discussed in
+        the 2013 POSA MOOC. For example, we won't have (new) videos on
+        pattern relationships (e.g., pattern sequences, pattern
+        languages, etc.), general discussions of frameworks, design
+        dimensions of concurrency and networking, overview of
+        middleware stacks, etc., since that's outside the scope of
+        Android. Likewise, the 2015 POSA MOOCs differ from the 2014 POSA MOOC since not only is there new material on Android concurrency, but the bulk of the lectures will be live, so there's more opportunity to ask questions. The 2015 POSA MOOC covers many POSA and GoF patterns addressed in Section 3
+        of the 2013 POSA MOOC, though they'll be presented in the
+        context of Java and Android instead of C++ and ACE.  </p>
     </li>
 
 <li> <b>How does the coverage of Android concurrency in Part 2 of the MoCCA Specialization compare/contrast with the coverage in Part 3?</b>
