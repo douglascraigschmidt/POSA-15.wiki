@@ -481,19 +481,11 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
         after the videos are released onto the POSA MOOC websites each
         week. These versions of the slides will have clickable links
         to make it easy to navigate to the supplemental material
-        referenced in the slides.  All the source code examples and
-        skeletons for the programming assignments will be available in
-        this <a
-        href="https://github.com/douglascraigschmidt/POSA-15/">GitHub
-        repository</a> once the Coursera POSA MOOC starts. A "cheat
-        sheet" for using Git is available <A
-        HREF="https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf
-        ">here</a> and step-by-step instructions for using GitHub are
-        available <a
-        href="https://help.github.com/articles/set-up-git">here</a>
-        and a video explaining the basics of Git and GitHub is
-        available <a
-        href="https://www.youtube.com/watch?v=U8GBXvdmHT4">here</a>.
+        referenced in the slides. </p>
+
+      <p>We've created a GitHub repository for the 2015 POSA&nbsp;MOOC&nbsp;assignments and examples, which can be accessed <a href="https://github.com/douglascraigschmidt/POSA-15">here</a>. You can either install/use GitHub to access each folder in the repository (as described <a title="Link: https://class.coursera.org/posaconcurrency-001/wiki/Installing_and_Using_Software" href="https://class.coursera.org/posaconcurrency-001/wiki/Installing_and_Using_Software">here</a>) or you can download it in a single zip file.  We <em>strongly</em> recommend you learn to use Git rather than downloading the zip file.</p>
+
+    <p>You can browse the latest/greatest&nbsp;Android source code online <a href="https://android.googlesource.com">here</a> or download it <a href="http://source.android.com">here</a>.
         </p> </li>
 
     <li> <b>How will the 2015 offering of the POSA MOOCs differ from 
