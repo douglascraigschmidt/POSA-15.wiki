@@ -10,14 +10,14 @@
             within mobile devices and from mobile devices to
             clouds.</p></li>
 
-          <li><p>Understand how pattern-oriented software
-            architecture and framework techniques can and cannot help to
-            alleviate these complexities.</p></li>
-
           <li><p>Apply patterns and frameworks to develop reusable and
             resilient concurrent applications and services using the
             Java object-oriented programming language and Android
             middleware.</p></li>
+
+          <li><p>Understand how pattern-oriented software
+            architecture and framework techniques can and cannot help to
+            alleviate the complexities of mobile device software.</p></li>
 
           <li><p>Know where to find additional sources of information
             on how to program mobile applications and services on
