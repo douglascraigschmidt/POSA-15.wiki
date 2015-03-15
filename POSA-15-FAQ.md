@@ -157,7 +157,7 @@
 
       <p>Our course assumes that students are comfortable programming
         in Java and have some experience programming Android apps in
-        Eclipse. If you don't have any Java programming
+        Eclipse. If you don't have much/any Java programming
         background you might consider taking the course <a
         href="https://www.udemy.com/java-tutorial/">Java for Complete
         Beginners</a> and/or watching my videos on Introduction to Java in the <A HREF="https://www.youtube.com/playlist?list=PLZ9NgFYEMxp7lylj-XC8h1kjatOjbh9ne">YouTube playlist</A> for my <A HREF="http://www.dre.vanderbilt.edu/~schmidt/cs251/">CS251</A> course at Vanderbilt. Likewise, you might also benefit from the <a
