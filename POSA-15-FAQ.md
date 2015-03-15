@@ -499,7 +499,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
         though you may need to register first at <a
         href="https://www.coursera.org/course/posa">this
         link.</a> A summary of the 2014 POSA MOOC is also available <a
-        href="http://www.dre.vanderbilt.edu/~schmidt/Coursera/spring-2014-posa.html">here</a>. </LI>
+        href="http://www.dre.vanderbilt.edu/~schmidt/Coursera/spring-2014-posa.html">here</a>.<p> </LI>
 
         <li><b>2013 POSA MOOC</b> -- All the video lectures,
         assignments, quizzes, and discussion forum postings from the
