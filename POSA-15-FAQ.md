@@ -1,5 +1,5 @@
 <OL>
-    <LI> <B> What are the course objectives?</b>
+    <LI> <B> What are the course learning objectives?</b>
 
       <P>Upon completing this course, students should be able to:
         <ul>
