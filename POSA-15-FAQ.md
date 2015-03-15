@@ -473,9 +473,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
         href="http://help.coursera.org/customer/portal/articles/971175-how-do-peer-assessments-work-">peer-grading
         system </a>.  </p> </li>
 
-    <li> <b>Where can students download the slides and source code
-        that are presented in the videos and the skeletons that are
-        provided for the programming assignments?</b>
+    <li> <b>Where are the slides and source code presented in the videos and the code skeletons provided for the programming assignments?</b>
 
       <p>PDF versions of the slides will be available for download
         after the videos are released onto the POSA MOOC websites each
