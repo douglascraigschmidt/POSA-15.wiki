@@ -116,7 +116,7 @@
 
       <p>As mentioned in FAQ item #4, this MOOC is based on material we teach to
         senior-level undergraduate students at Vanderbilt. This
-        material is intended for self-motivated students who
+        MOOC is intended for self-motivated students who
         <ul>
         <li> Know Java, Eclipse, and Git (or can learn them quickly on
         their own) 
