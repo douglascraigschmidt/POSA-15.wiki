@@ -70,7 +70,7 @@
       <p>All the core material in these MOOCs (i.e., Sections 1, 2, and 3) will be presented in
       live lectures, which will be recorded automatically and made
       available in the "Video Lectures" portion of the POSA MOOC
-      websites, as discussed in FAQ item #2.  The Section 0 Lectures have been pre-recorded and students are encouraged to view them prior to the official start of the MOOC since they provide an overview of the MOOC contents and cover background information on concurrency, patterns, and frameworks that's relevant to later sections in the MOOC.  In addition, there will be
+      websites, as discussed in FAQ item #2.  The Section 0 Lectures have been pre-recorded and students are encouraged to view them in "Week 0" (i.e., prior to the official start of the MOOC) since they provide an overview of the MOOC contents and cover background information on concurrency, patterns, and frameworks that's relevant to the main sections in the MOOC.  In addition, there will be
       supplemental lectures for much of the material, including
       pre-recorded videos from the 2014 POSA MOOC (which
       are available at the link provided in FAQ item #27) and lectures of my Vanderbilt courses on Android (e.g., <A HREF="http://www.dre.vanderbilt.edu/~schmidt/cs282/">CS 282</a> and <A HREF="http://www.dre.vanderbilt.edu/~schmidt/cs251">CS 251</a>, as discussed in FAQ
