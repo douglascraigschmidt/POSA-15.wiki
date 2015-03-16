@@ -1055,7 +1055,9 @@ will be no extra assignments.  </p> </li>
 
 <li> <b>Is there a way to get the Android Virtual Device (AVD) emulator to run faster?</b>
 
-      <p>If you run on an Intel-based development machine we recommend you install the Intel <A HREF="https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager">Hardware Accelerated Execution Manager (HAXM)</A>, which greatly speeds up the performance of the AVD emulator.</p>
+      <p>If you run on an Intel-based development machine we recommend you install the Intel <A HREF="https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager">Hardware Accelerated Execution Manager (HAXM)</A>, which greatly speeds up the performance of the AVD emulator. In order for HAXM to work you'll need an Intel processor with support for Intel VT-x, Intel EM64T (Intel 64),
+and Execute Disable (XD) Bit functionality, as well as least 1 GB of available RAM.
+</p>
 
 
   </ol> 
