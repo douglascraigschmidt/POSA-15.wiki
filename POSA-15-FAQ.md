@@ -398,7 +398,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
 
   <li> <b>Can Android Studio be used as the development environment for the POSA MOOCs?</b>
 
-      <p>You're welcome to use Android Studio as your personal development environment.  However, all assignments submitted for peer grading <em>must</em> work with Eclipse since the <A HREF="http://www.surelogic.com/">SureLogic</A> analysis tools we plan on using for these MOOCs only work with Eclipse at this point.</p>
+      <p>You're welcome to use Android Studio as your development environment and for evaluating peer assignments since the Java code skeletons we provide should work in both Eclipse and Android Studio.  However, if you want to use the <A HREF="http://www.surelogic.com/">SureLogic</A> analysis tools to help find race conditions and other concurrency hazards in your programs you'll need to use Eclipse since these tools only work as an Eclipse plug-in at this point.  Note that you're not required to use these tools, but they are very helpful in pinpointing bugs in concurrent programs (speaking from personal experience). </p>
 
     <li>
       <b>Is there a required textbook?</b>
