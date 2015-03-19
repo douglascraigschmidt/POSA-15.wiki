@@ -31,7 +31,7 @@
       <p>This MOOC uses a combination of live lectures and recorded
         lectures, so you can watch the videos at a time and a pace
         that is most convenient for you.  The interactive live
-        lectures will be held on Monday mornings at 11am eastern time
+        lectures will be held on Monday mornings (beginning Monday, March 23rd) at 11am eastern time
         via Google Hangout.  These lectures will be recorded,
         post-produced, captioned, and then made available for students who aren't
         able to attend the live lectures. </P>
