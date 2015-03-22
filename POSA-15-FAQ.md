@@ -1057,8 +1057,7 @@ and Execute Disable (XD) Bit functionality, as well as least 1 GB of available R
 
 <li> <b>How can students install/use the SureLogic analysis tools?</b>
 
-      <p>Installation instructions for the SureLogic analysis tools are available <A HREF="http://www.surelogic.com/static/eclipse/install.html">here</A>. the The SureLogic tools require Eclipse be running on Java 7. Moreover, the Eclipse needs to be reasonably modern (see the installation instructions for details on versions that are supported).  Please cut and paste the following pre-activiated license:
-
+      <p>Installation instructions for the SureLogic analysis tools are available <A HREF="http://www.surelogic.com/static/eclipse/install.html">here</A>. These tools require that Eclipse run on Java 7. Moreover, the version of Eclipse must be reasonably modern -- the installation instructions has details on versions of Eclipse that are supported (Android Studio is not yet supported). Please also cut and paste the following pre-activated license:
 <pre><code>
 [sl-#v1.0#(7da893fe23ff965eb334ac6467d577b05b8e25325644ecc97f0234baa
 1e35e085497104004d41e1ae35bfb453c999cbce66dea1b91bf50a9500acfc5a9ae7
