@@ -395,7 +395,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
 
       <p>You're welcome to use Android Studio as your development environment since the Java code skeletons we provide along with the assignment projects should work with either Eclipse or Android Studio.  Moreover, you only need to upload Java source files to the Coursera peer evaluation site, so these Java files should also work fine with either Eclipse and Android Studio during the peer assessment process.</p>
 
-<p> Please note that if you want to use the <A HREF="http://www.surelogic.com/">SureLogic</A> analysis tools to help find race conditions and other concurrency hazards in your programs you'll need to use Eclipse since these tools only work as an Eclipse plug-in at this point.  You're not required to use these tools, though they are <em>very</em> helpful in pinpointing bugs in concurrent programs (speaking from personal experience). </p>
+<p> Please note that if you want to use the <A HREF="http://www.surelogic.com/">SureLogic</A> analysis tools (see FAQ item #63) to help find race conditions and other concurrency hazards in your programs you'll need to use Eclipse since these tools only work as an Eclipse plug-in at this point.  You're not required to use these tools, though they are <em>very</em> helpful in pinpointing bugs in concurrent programs (speaking from personal experience). </p>
 
     <li>
       <b>Is there a required textbook?</b>
@@ -1053,7 +1053,36 @@ will be no extra assignments.  </p> </li>
 
       <p>If you run on an Intel-based development machine we recommend you install the Intel <A HREF="https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager">Hardware Accelerated Execution Manager (HAXM)</A>, which greatly speeds up the performance of the AVD emulator. In order for HAXM to work you'll need an Intel processor with support for Intel VT-x, Intel EM64T (Intel 64),
 and Execute Disable (XD) Bit functionality, as well as least 1 GB of available RAM.
-</p>
+</p> </li>
 
+<li> <b>How can students install/use the SureLogic analysis tools?</b>
 
+      <p>Installation instructions for the SureLogic analysis tools are available <A HREF="http://www.surelogic.com/static/eclipse/install.html">here</A>. the The SureLogic tools require Eclipse be running on Java 7. Moreover, the Eclipse needs to be reasonably modern (see the installation instructions for details on versions that are supported).  Please cut and paste the following pre-activiated license:
+
+<pre><code>
+[sl-#v1.0#(7da893fe23ff965eb334ac6467d577b05b8e25325644ecc97f0234baa
+1e35e085497104004d41e1ae35bfb453c999cbce66dea1b91bf50a9500acfc5a9ae7
+5fa8794195c2664e1290e9d0d2845d7e504a7033e1a4e549dd24208f4974ea751499
+006c80f4c47bd77829fd34aec706bf991cd15bddc579f0e5ca2a288b4d0a2bfd4882
+833c5eda7a9f5537089fe4e7739436bac84b801ac4e410739db640dcb51976387481
+ec837d077ff84653ad057a524a2205b45024a9dd4f20f238b5f83884e38375df2f09
+add5633b4b91b2e276336e85e398e080d65973ffe4d3fc3210a902733e5dd43eab81
+2c5d8455fca570f2bd32e156399172c511fa2d1f96b54fe3aaO69643d38396666333
+033342d373939372d343031352d623063312d6237323334633631383839370a686f6
+c6465723d547269616c20557365720a70726f647563743d416c6c20546f6f6c730a6
+475726174696f6e496e446179733d34350a696e7374616c6c6174696f6e446561646
+c696e653d323031352d30362d32320a747970653d5573650a6d61784163746976653
+d320a706572666f726d4e6574436865636b3d66616c73650a7e1da)][sl-nc-#v1.0
+#(5f04b42c28e92a118ee3755258b4a165305008e5d5abb11719238994d2647b614d
+63f679000a44ac4d43eda48ac94ac3a0207ee564ee59f9c55a0748a5547cfcd11161
+d86b58b8c459f991aaaa447ff6f5260578606ce2a50a084bd4a775708fe20c4dce15
+b710f54dc359986b98288eb929988e2be4c1c778d41ba59f646b5ea2a60db5f7751d
+c6b693a362f9b674857536082c964d33667f416dd9197ec397a7c18187b80de19c5f
+5d3c84965ea45782d6fbddadc9d0474b09f512f86a8c69e3768dd8e9bd958eba616e
+5c85ac6c2f9c57d672f00287433b7f79b71472b2ccfb49e5be21cbffae35199aa41c
+f3cd6f9d1effbc1ab14b255937eb5033a85fabc4bO69643d38396666333033342d37
+3939372d343031352d623063312d6237323334633631383839370a646174653d3230
+31352d30352d30360a6ae)]
+</pre><code>
+</p> </li>
   </ol> 
