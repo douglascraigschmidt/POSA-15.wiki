@@ -36,6 +36,11 @@
         post-produced, captioned, and then made available for students who aren't
         able to attend the live lectures. </P>
 
+       <p>We will also hold weekly "Virtual Office Hours" (VOH), which will be held on Wednesday mornings (beginning Wednesday, March 25th), typically starting at 10am or 11am eastern time via Google Hangout (the exact times will be posted to the Announcements page of the MOOC). In the VOH sessions
+        I'll answer questions from students and lead impromptu
+        discussions with students live via Google Hangout and
+        YouTube. We may also use the VOH sessions to continue presenting lecture material that couldn't fit into the Monday timeslot.  See FAQ item #13 for more information on VOH.</p> 
+
         <P> There will be periodic programming assignments that will
         have a deadline, which will be clearly marked on the POSA MOOC
         websites and in the course calendar available by clicking on
@@ -59,11 +64,6 @@
         quizzes, programming assignments, etc.), for each week available three days early (i.e., by Fridays) by 9am eastern time (2pm UTC/GMT) so that students can watch and read
         the material over the weekend prior to the beginning of the
         next week.  Note, however, that it's not always possible to achieve this goal due to other constraints and commitments.</P> </li>
-
-        <p>We will hold periodic "Virtual Office Hours" (VOH), where
-        I'll answer questions from students and lead impromptu
-        discussions with students live via Google Hangout and
-        YouTube. See FAQ item #13 for more information on VOH.</p> </li>
 
     <li><b>What are "Section 0" Lectures and "Supplemental" Lectures?</b>
 
