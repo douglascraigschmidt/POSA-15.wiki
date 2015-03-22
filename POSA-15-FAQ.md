@@ -230,7 +230,7 @@
         and/or other students taking this MOOC. Step-by-step
         instructions on how to setup an Android development
         environment using Java, Eclipse, and Git are
-        available <A HREF="https://class.coursera.org/posaconcurrency-001/wiki/Installing_and_Using_Software">here</a>.  </p> 
+        available <A HREF="https://class.coursera.org/posaconcurrency-001/wiki/Installing_and_Using_Eclipse_and_Git">here</a>.  </p> 
 
 <p>Before posting on the forums, it's important to read, understand, and follow the Coursera <A HREF="http://help.coursera.org/customer/portal/articles/1220499-forum-code-of-conduct">Forum Code of Conduct</A>. In particular, rants and flames (such as "Android sucks," "Language X is better than Java," "Patterns are bad,"
 or "I hate these lectures") will be ignored and/or removed since they generate much more heat than light and disrupt the learning process.  Moreover, insulting, condescending, disrespectful, or abusive postings will not be tolerated and will result in students being removed from the course.
@@ -422,7 +422,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
 
       <P>Programming assignments for the POSA MOOCs will use the Eclipse Android
         Development Tool (ADT) environment.  Instructions on how to setup the software development environment is
-        available <a href="https://class.coursera.org/posaconcurrency-001/wiki/Installing_and_Using_Software">here</a>.  If you're using a different development environment (such as Android Studio) or a different build tool (such as <a
+        available <a href="https://class.coursera.org/posaconcurrency-001/wiki/Installing_and_Using_Eclipse_and_Git">here</a>.  If you're using a different development environment (such as Android Studio) or a different build tool (such as <a
         href="https://code.google.com/p/maven-android-plugin/">Maven</a>)
         you'll need to enlist the help of the Community TAs and other students on the online
         discussion forum.
@@ -483,7 +483,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
         to make it easy to navigate to the supplemental material
         referenced in the slides. </p>
 
-      <p>We've created a GitHub repository for the 2015 POSA&nbsp;MOOC&nbsp;assignments and examples, which can be accessed <a href="https://github.com/douglascraigschmidt/POSA-15">here</a>. You can either install/use GitHub to access each folder in the repository (as described <a title="Link: https://class.coursera.org/posaconcurrency-001/wiki/Installing_and_Using_Software" href="https://class.coursera.org/posaconcurrency-001/wiki/Installing_and_Using_Software">here</a>) or you can download it in a single zip file.  We <em>strongly</em> recommend you learn to use Git rather than downloading the zip file.</p>
+      <p>We've created a GitHub repository for the 2015 POSA&nbsp;MOOC&nbsp;assignments and examples, which can be accessed <a href="https://github.com/douglascraigschmidt/POSA-15">here</a>. You can either install/use GitHub to access each folder in the repository (as described <a title="Link: https://class.coursera.org/posaconcurrency-001/wiki/Installing_and_Using_Eclipse_and_Git" href="https://class.coursera.org/posaconcurrency-001/wiki/Installing_and_Using_Eclipse_and_Git">here</a>) or you can download it in a single zip file.  We <em>strongly</em> recommend you learn to use Git rather than downloading the zip file.</p>
 
     <p>You can browse the latest/greatest&nbsp;Android source code online <a href="https://android.googlesource.com">here</a> or download it <a href="http://source.android.com">here</a>.
         </p> </li>
