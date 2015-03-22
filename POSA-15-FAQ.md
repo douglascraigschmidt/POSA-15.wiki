@@ -46,7 +46,7 @@
         websites and in the course calendar available by clicking on
         the calendar icon next to the "Upcoming Deadlines" label. This
         calendar is automatcally updated as the material is
-        released. </P>
+        released. The programming assignments will be available by 9am eastern time (1pm UTC/GMT) on Monday mornings (ideally, they will be available before then). </P>
 
         <P>Each week for the first several weeks (starting with Week 1)
         a programming assignment will be released via the
@@ -58,12 +58,7 @@
         though their due dates will all be the last day of class so
         you can take them as time permits. There won't be
         any "late dates" for quizzes since they are due the last day
-        of class. </P> 
-
-       <p>We will strive to make the course material (e.g., supplemental lectures,
-        quizzes, programming assignments, etc.), for each week available three days early (i.e., by Fridays) by 9am eastern time (2pm UTC/GMT) so that students can watch and read
-        the material over the weekend prior to the beginning of the
-        next week.  Note, however, that it's not always possible to achieve this goal due to other constraints and commitments.</P> </li>
+        of class. </P>  </li>
 
     <li><b>What are "Section 0" Lectures and "Supplemental" Lectures?</b>
 
