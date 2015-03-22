@@ -276,7 +276,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
         diagrams on the slides, etc.). If you have time, you might
         also want to read the material referenced by the links
         provided at the bottom of many slides, which are listed on the
-        2015 POSA MOOC wiki maintained by students.  </p> </li>
+        2015 POSA Concurrency MOOC <A HREF="https://share.coursera.org/wiki/index.php/Posaconcurrency-001:Main">wiki</A> maintained by students.  </p> </li>
 
     <li><b>How do the CS 282 and CS 251 videos relate to the 2015 POSA MOOC
         videos?</b>
@@ -640,7 +640,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
 
       <p>Students in the POSA MOOC are crowd-sourcing the links from
         all the lecture slides and adding them to the POSA
-        wiki, so please contribute to this effort. All the lecture
+        <A HREF="https://share.coursera.org/wiki/index.php/Posaconcurrency-001:Main">wiki</A>, so please contribute to this effort. All the lecture
         slides will be available in PDF form after the videos have
         been uploaded to the Coursera POSA MOOC websites each week, so
         you can also access the links that way. Note that the
