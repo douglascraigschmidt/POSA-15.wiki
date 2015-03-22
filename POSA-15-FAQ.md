@@ -913,8 +913,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
           <p> All "non-introductory" videos have in-video quizzes,
         which pop up periodically (typically prior to the "Summary"
         segments) and ask students questions about what they've been
-        watching. All of Section 0 and the intros to each Section or
-        Module are considered "introductory" videos. Likewise, the
+        watching. All of Section 0 and the intros to each Section are considered "introductory" videos. Likewise, the
         "Supplemental Lectures" described in FAQ item #3 may not have
         in-video quizzes. In-quiz videos only appear if you stream the
         videos from the Coursera server, but don't appear if you
@@ -954,7 +953,7 @@ tools covered in each MOOC in the Specialization.  </p> </li>
 
 <li><b>What is the naming scheme for the videos?</b>
 
-<p>The videos are named in order according to the Section, Module, and
+<p>The videos are named in order according to the Section and
 Part they appear, which corresponds to the MOOC syllabi rather than to
 the week in which they appear (since each new offering of the POSA
 MOOCs will likely have a different mapping onto weeks, so that
