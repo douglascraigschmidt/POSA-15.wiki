@@ -33,7 +33,7 @@
         that is most convenient for you.  The interactive live
         lectures will be held on Monday mornings (beginning Monday, March 23rd), typically starting at 10am or 11am eastern time
         via Google Hangout (the exact times will be posted to the Announcements page of the MOOC).  These live lectures constitute the "official" content of the MOOC (see item #3 in the FAQ for info on the supplemental lectures). The lectures will be recorded by Google Hangout automatically and the "raw" version of the lecture will be available on YouTube shortly after they complete. The raw version will then be post-produced, captioned, and made available in the POSA MOOC website a day or so after they are presented for students who aren't
-        able to attend the live lectures.  </P>
+        able to attend the live lectures. Subtitles will be added by Coursera at whatever pace they can manage once the lecture videos are posted on the website. </P>
 
        <p>We will also hold weekly "Virtual Office Hours" (VOH), which will be held on Wednesday mornings (beginning Wednesday, March 25th), typically starting at 10am or 11am eastern time via Google Hangout (the exact times will be posted to the Announcements page of the MOOC). In the VOH sessions
         I'll answer questions from students and lead impromptu
