@@ -1,8 +1,10 @@
+**General**  
 Prof Douglas C. Schmidt:  http://www.dre.vanderbilt.edu/~schmidt/DigitalLearning/  
 Android Source code: http://source.android.com  
   
-Google IO video: Anatomy and physiology of Android.  
-   — Watch lectures carefully and multiple times. Patterns and frames provided by Android.G  
+Google IO video: Anatomy and physiology of Android
+https://youtu.com/G-36noTCaiA?list=PLB_QFf1fzn9NXXC5Zjp2JTa9WLwebXtC_  
+   — Watch lectures carefully and multiple times. Patterns and frames provided by Android.  
   
 **Books:**  
     OS Books: http://os-book.com  
@@ -40,19 +42,18 @@ Pearson Live lessons: http://www.dre.vanderbilt.edu/~schmidt/LiveLessons/
   Accidental complexity: tools, use of C libraries, low level API (non POSIX threads in C UNIX)   
   Inherent complexity: deadlock, scheduling, synchronization  
   
-    Wiki old school debugging: http://en.wikipedia.org/wiki/Trepanning  
-    Heisenbug: http://en.wikipedia.org/wiki/Heisenbug  
-    Multithreaded debugging techniques: http://www.drdobbs.com/cpp/multithreaded-debugging-techniques/199200938  
-    Race condition: http://en.wikipedia.org/wiki/Race_condition  
-    Dynamic analysis and debugging: http://www.dre.vanderbilt.edu/~schmidt/PDF/DSIS.pdf  
-    Synchronization: http://en.wikipedia.org/wiki/Synchronization_(computer_science)  
-    Scheduling computing: http://en.wikipedia.org/wiki/Scheduling_(computing)  
-    Deadlock: http://en.wikipedia.org/wiki/Deadlock  
-    No Silver Bullet: http://en.wikipedia.org/wiki/No_Silver_Bullet  
-    No Silver Bullet paper: http://faculty.salisbury.edu/~xswang/Research/Papers/SERelated/no-silver-bullet.pdf  
-    Networked architecture:  http://www.dre.vanderbilt.edu/~schmidt/PDF/BC-schmidt.pdf  
-  
-  
+Wiki old school debugging: http://en.wikipedia.org/wiki/Trepanning  
+Heisenbug: http://en.wikipedia.org/wiki/Heisenbug  
+Multithreaded debugging techniques: http://www.drdobbs.com/cpp/multithreaded-debugging-techniques/199200938  
+Race condition: http://en.wikipedia.org/wiki/Race_condition  
+Dynamic analysis and debugging: http://www.dre.vanderbilt.edu/~schmidt/PDF/DSIS.pdf  
+Synchronization: http://en.wikipedia.org/wiki/Synchronization_(computer_science)  
+Scheduling computing: http://en.wikipedia.org/wiki/Scheduling_(computing)  
+Deadlock: http://en.wikipedia.org/wiki/Deadlock  
+No Silver Bullet: http://en.wikipedia.org/wiki/No_Silver_Bullet  
+No Silver Bullet paper: http://faculty.salisbury.edu/~xswang/Research/Papers/SERelated/no-silver-bullet.pdf  
+Networked architecture:  http://www.dre.vanderbilt.edu/~schmidt/PDF/BC-schmidt.pdf  
+
 **Overview of patterns and frameworks:**  
   Reasoning about software quality scenarios: http://www.sei.cmu.edu/architecture/start/reasoning.cfm  
   Observer pattern: http://en.wikipedia.org/wiki/Observer_pattern  
