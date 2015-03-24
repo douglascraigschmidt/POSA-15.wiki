@@ -3,7 +3,7 @@ Prof Douglas C. Schmidt:  http://www.dre.vanderbilt.edu/~schmidt/DigitalLearning
 Android Source code: http://source.android.com  
   
 Google IO video: Anatomy and physiology of Android
-https://youtu.com/G-36noTCaiA?list=PLB_QFf1fzn9NXXC5Zjp2JTa9WLwebXtC_  
+https://youtu.be/G-36noTCaiA?list=PLB_QFf1fzn9NXXC5Zjp2JTa9WLwebXtC_    
    — Watch lectures carefully and multiple times. Patterns and frames provided by Android.  
   
 **Books:**  
