@@ -1084,7 +1084,7 @@ f3cd6f9d1effbc1ab14b255937eb5033a85fabc4bO69643d38396666333033342d37
 </pre><code>
 </p> </li>
 
-li> <b>How long does it take for the subtitles to appear for the live lectures?</b>
+<li> <b>How long does it take for the subtitles to appear for the live lectures?</b>
 
       <p>One of the innovative aspects of the POSA MOOCs is that the lectures are presented live.  The subtitling of these live lectures is done by Coursera and should be available relatively soon after the videos are posted to the POSA MOOC website.  Note that the MOOC teaching staff has no control over this process, so you'll need to be patient.  The Supplemental Lectures are already subtitled, however, so if you'd like to read transcripts of earlier presentations on many of these topics feel free to watch those videos while the subtitling of the live lectures is occurring.
 </p> </li>
