@@ -5,24 +5,31 @@ Google IO video: Anatomy and physiology of Android: https://youtu.be/G-36noTCaiA
    — Also at: https://sites.google.com/site/io/anatomy--physiology-of-an-android
    — Watch lectures carefully and multiple times. Patterns and frames provided by Android.G
 
-** Books: **
+**Books:**
     OS Books: http://os-book.com
     Concurrent programming in Java book: http://gee.cs.oswego.edu/dl/cpj/
     POSA books: http://www.dre.vanderbilt.edu/~schmidt/POSA/
 
-**Why Concurrency: **
+**Why Concurrency:**
  - Simplify program  structure
  - Increase performance
  - Improve responsiveness of apps
 
 FAQs: https://github.com/douglascraigschmidt/POSA-15/wiki/POSA-15-FAQ
+
 Full Stack developer: http://www.laurencegellert.com/2012/08/what-is-a-full-stack-developer
+
 Event driven programming: http://en.wikipedia.org/wiki/Event-driven_programming
+
 AsyncTask: http://developer.android.com/reference/android/os/AsyncTask.html
 Design Patterns: http://en.wikipedia.org/wiki/Design_Patterns
+
 Active Object: http://en.wikipedia.org/wiki/Active_object
+
 Reator model: http://www.dre.vanderbilt.edu/~schmidt/PDF/Reactor.pdf
+
 Concurrency patterns : http://en.wikipedia.org/wiki/Concurrency_pattern
+
 Half sync half async: http://www.dre.vanderbilt.edu/~schmidt/PDF/HS-HA.pdf
 Multithreading computer architecture: http://en.wikipedia.org/wiki/Multithreading_(computer_architecture)
 Worker threads: http://developer.android.com/guide/components/processes-and-threads.html
