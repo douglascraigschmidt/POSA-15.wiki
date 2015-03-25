@@ -15,6 +15,7 @@ Google IO video: Anatomy and physiology of Android: https://youtu.be/G-36noTCaiA
  - Increase performance
  - Improve responsiveness of apps
 
+**Course Overview:**
 * FAQs: https://github.com/douglascraigschmidt/POSA-15/wiki/POSA-15-FAQ
 * Full Stack developer: http://www.laurencegellert.com/2012/08/what-is-a-full-stack-developer
 * Event driven programming: http://en.wikipedia.org/wiki/Event-driven_programming
