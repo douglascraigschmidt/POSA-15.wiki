@@ -560,12 +560,11 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
     </p>
     </li> 
 
-    <li> <b>Where is the source code that corresponds to the pathnames
+     <li> <b>Where is the source code that corresponds to the pathnames
         embedded in the slides shown in the videos?</b>
 
       <p>All the Android source code referenced by the pathnames in
-        the slides shown in the videos is available from <a
-        href="http://source.android.com/">here</a>.  If you download
+        the slides shown in the videos is available for browsing online <a href="https://android.googlesource.com" title="Link: https://android.googlesource.com">here</a> or for downloading <a href="http://source.android.com" title="Link: http://source.android.com">here</a>. Likewise, you can browse the latest/greatest Java source code online <a href="http://hg.openjdk.java.net/jdk8/jdk8/jdk/file/687fd7c7986d/src">here</a> or download it&nbsp;<a href="http://www.mkyong.com/java/where-to-download-jdk-source-code/">here</a>. For example, if you want to find implementations of the Thread class (both Java and C++ versions) simply google "Thread site:android.googlesource.com" in your browser and you'll get a list of relevant links containing the implementations. </p> <p> If you download
         this source code to your computer the pathnames will be
         relative to the top-level source directory and typically start
         with the bionic, dalvik, frameworks, libcore, or packages
