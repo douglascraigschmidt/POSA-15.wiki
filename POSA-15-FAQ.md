@@ -718,18 +718,18 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
 
       <ul> <li><p>The POSA MOOC teaching staff will not provide individual feedback on student assignments, though we
         will present our solutions to the assignments in the weekly
-        "Virtual Office Hours" described in FAQ item #13. If you run into problems feel free to post your buggy code to the
-        appropriate assignment discussion forum so that other students
-        can provide you tips on fixing your bugs.  Please don't post
-        working solutions to the discussion forum, however, since that
-        violates the Coursera Code of Conduct.  </p></li>
+        "Virtual Office Hours" described in FAQ item #13. See FAQ item #65 for suggestions on what to do if you run into problems. </p></li>
 
         <li><p>Some things will inevitably go awry, e.g., peer graders
         will undoubtedly not follow the rubric correctly, unit tests
         will need to change, students will forget to add their source
         code when they submit their solutions, important deadlines
         will be missed due to unforeseen circumstances, assignments
-        will be modified after they are released, etc.</li></ul><p>Due
+        will be modified after they are released, etc.</li>
+
+<li><p>The lecture form and/or content will not be tailored to the individual needs of each student.</p></li></ul>
+
+<p>Due
         to the massive number of students--coupled with the very
         limited teaching staff--it's unfortunately sometimes the case
         that the instructors won't be able to "make it right" in a
@@ -1089,4 +1089,12 @@ f3cd6f9d1effbc1ab14b255937eb5033a85fabc4bO69643d38396666333033342d37
 
       <p>One of the innovative aspects of the POSA MOOCs is that the lectures are presented live.  The subtitling of these live lectures is done by Coursera and should be available relatively soon after the videos are posted to the POSA MOOC website.  Note that the MOOC teaching staff has no control over this process, so you'll need to be patient.  The Supplemental Lectures are already subtitled, however, so if you'd like to read transcripts of earlier presentations on many of these topics feel free to watch those videos while the subtitling of the live lectures is occurring.
 </p> </li>
+
+<li> <b>How can students get help if their solutions to the programming assignments aren't working?</b>
+
+<p>Although the teaching staff doesn't have the resources to help individual students debug their programs, if you run into problems feel free to post your buggy code to the
+        appropriate assignment discussion forum so that other students
+        can provide you tips on fixing your bugs.  Please don't post
+        working solutions to the discussion forum, however, since that
+        violates the Coursera Code of Conduct. </p> </li>
   </ol> 
