@@ -231,11 +231,13 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
 </p>
 </li>
 
-    <li> <b>How many and what types of programming assignments will
+    <li> <b>How many and what types of quizzes and programming assignments will
       there be in this MOOC?</b>
 
-      <P>We'll have 3-4 programming assignments in each of the POSA
-        MOOCs. The assignments will vary for each MOOC offering, but in general they involve applying Android concurrency frameworks to do things like implement an app to download, store, and display images; implement an app that prints "ping" and "pong" successively in different threads; and implement a concurrent version of the “Daily Selfie” app from Prof. Porter's MOOC. All source code examples and skeletons for the
+      <P>There will be weekly quizzes, all of which will be auto-graded. The due dates for these quizzes will be the last day of class so you can take them as time permits. There won't be any "late dates" for quizzes since they are due the last day of class. </P>
+
+There will also be ~3 programming assignments in each of the POSA
+        MOOCs. Each programming assignment will be peer graded, as described in item #@@ in the FAQ. The assignments will vary for each MOOC offering, but in general they involve applying Android concurrency frameworks to do things like implement an app to download, store, and display images; implement an app that prints "ping" and "pong" successively in different threads; and implement a concurrent version of the “Daily Selfie” app from Prof. Porter's MOOC. All source code examples and skeletons for the
         programming assignments are available in this <a
         href="https://github.com/douglascraigschmidt/POSA-15/">GitHub
         repository</a>.  </p> </li>
