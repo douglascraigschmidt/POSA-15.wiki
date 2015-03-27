@@ -1099,4 +1099,9 @@ f3cd6f9d1effbc1ab14b255937eb5033a85fabc4bO69643d38396666333033342d37
         can provide you tips on fixing your bugs.  Please don't post
         working solutions to the discussion forum, however, since that
         violates the Coursera Code of Conduct. </p> </li>
+
+<li> <b>What is a "hook method"?</b>
+
+<p>A hook method is a specific point in a framework-based program where developers can customize generic framework components with callbacks that the framework invokes to run application-specific logic. Hook methods in Java-based frameworks (such as Android) are typically defined by extending a super class or implementing an interface & overriding a virtual (possibly abstract) method.  The run() method in a Java Thread/Runnable is a good example of a hook method that is discussed in the Week 1 lectures. </p> </li>
+
   </ol> 
