@@ -718,8 +718,8 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
         instructors teach at Vanderbilt and the University of
         Maryland.  In particular: </p>
 
-      <ul> <li><p>The POSA MOOC teaching staff will not provide individual feedback on student assignments, though we
-        will present our solutions to the assignments in the weekly
+      <ul> <li><p>The POSA MOOC teaching staff will not provide individual feedback on student assignments, so please don't send us email directly. We
+        will, however, present our solutions to the assignments in the weekly
         "Virtual Office Hours" described in FAQ item #13. See FAQ item #65 for suggestions on what to do if you run into problems. </p></li>
 
         <li><p>Some things will inevitably go awry, e.g., peer graders
