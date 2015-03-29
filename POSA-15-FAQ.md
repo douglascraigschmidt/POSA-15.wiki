@@ -37,7 +37,7 @@
 <LI><p>The raw version will be post-produced and made available as MP4 videos in the POSA MOOC website a day or so after they are presented for students who aren't able to attend the live lectures. These videos will be split into two sections: (1) Slide presentations and (2) Q&A discussions of the slide presentations. Subtitles will be added by Coursera at whatever pace they can manage once the lecture videos are posted on the website. </P></li>
 </ul>
 
-       <p>We will also hold weekly "Virtual Office Hours" (VOH), which will be held on Wednesday mornings (beginning Wednesday, March 25th), typically starting at 10am or 11am eastern time via Google Hangout (the exact times will be posted to the Announcements page of the MOOC). In the VOH sessions
+       <p>We will also hold weekly "Virtual Office Hours" (VOH), which will be held on Wednesday or Thursday mornings (beginning Wednesday, March 25th), typically starting at 10am or 11am eastern time via Google Hangout (the exact times will be posted to the Announcements page of the MOOC). In the VOH sessions
         I'll answer questions from students and lead impromptu
         discussions with students live via Google Hangout and
         YouTube. We may also use the VOH sessions to continue presenting lecture material that couldn't fit into the Monday timeslot.  See FAQ item #13 for more information on VOH.</p> 
@@ -1103,5 +1103,11 @@ f3cd6f9d1effbc1ab14b255937eb5033a85fabc4bO69643d38396666333033342d37
 <li> <b>What is a "hook method"?</b>
 
 <p>A hook method is a specific point in a framework-based program where developers can customize generic framework components with callbacks that the framework invokes to run application-specific logic. Hook methods in Java-based frameworks (such as Android) are typically defined by extending a super class or implementing an interface & overriding a virtual (possibly abstract) method.  The run() method in a Java Thread/Runnable is a good example of a hook method that is discussed in the Week 1 lectures. </p> </li>
+
+<li> <b>Why do the times/days of the Live Lectures and Virtual Office Hours change?<b>
+
+<p>There is no single time/day that is perfect for all the students from around the world.  Moreover, I have other commitments during the week.  As a result, the times/dates of the Live Lectures and Virtual Office Hours on Google Hangout may change from week-to-week.  The schedule of the Google Hangout sessions for each will be posted prior to the start of each week. </p> </li>
+
+
 
   </ol> 
