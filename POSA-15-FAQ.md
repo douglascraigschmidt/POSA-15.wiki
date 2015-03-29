@@ -1106,7 +1106,7 @@ f3cd6f9d1effbc1ab14b255937eb5033a85fabc4bO69643d38396666333033342d37
 
 <li> <b>Why do the times/days of the Live Lectures and Virtual Office Hours change?<b>
 
-<p>There is no single time/day that is perfect for all the students from around the world.  Moreover, I have other commitments during the week.  As a result, the times/dates of the Live Lectures and Virtual Office Hours on Google Hangout may change from week-to-week.  The schedule of the Google Hangout sessions for each will be posted prior to the start of each week. </p> </li>
+<p>There is no single time/day that is perfect for all the students from around the world.  Moreover, I have other commitments during the week.  As a result, the times/dates of the Live Lectures and Virtual Office Hours on Google Hangout may change from week-to-week.  The schedule of the Google Hangout sessions for each will be posted prior to the start of each week. If you're unable to attend in person please feel free to post questions in the appropriate discussion forum (i.e., either <A HREF=">https://class.coursera.org/posaconcurrency-001/forum/list?forum_id=8">Lectures</A> or <A HREF="https://class.coursera.org/posaconcurrency-001/forum/list?forum_id=10013">Virtual Office Hours</A>) and I'll answer them during the session. </p> </li>
 
 
 
