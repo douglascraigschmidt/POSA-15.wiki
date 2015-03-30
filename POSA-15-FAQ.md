@@ -666,7 +666,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
         covered in the POSA MOOC videos are developed and used in
         practice. We've developed complete example programs for the
         MOOC that are available <a
-        href="https://github.com/douglascraigschmidt/POSA-15/tree/master/ex">here</a>. There's
+        href="https://github.com/douglascraigschmidt/POSA-14/tree/master/ex">here</a>. There's
         also example code in the assignments available <a
         href="https://github.com/douglascraigschmidt/POSA-15/tree/master/assignments">here</a>,
         though you'll need to fill in the "TODO" comments to get them
