@@ -1111,5 +1111,5 @@ f3cd6f9d1effbc1ab14b255937eb5033a85fabc4bO69643d38396666333033342d37
 
 <li> <b>Why do programs fail to download images when running in the Android emulator?<b>
 
-<p>The Android emulator needs to be configured to access the Internet.  Information on how to perform this configuration is available <A HREF="hhttp://developer.android.com/tools/devices/emulator.html#emulatornetworking">here</A>. </p> </li>
+<p>The Android emulator needs to be configured to access the Internet.  Information on how to perform this configuration is available <A HREF="http://developer.android.com/tools/devices/emulator.html#emulatornetworking">here</A>. </p> </li>
   </ol> 
