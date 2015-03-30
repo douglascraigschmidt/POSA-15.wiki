@@ -471,7 +471,8 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
         do to map what we're covering in the videos and projects to
         the languages you want to use. You may also find it hard to
         get feedback on your work via the Coursera <a
-        href="http://help.coursera.org/customer/portal/articles/971175-how-do-peer-assessments-work-">peer-grading
+        href="https://learner.coursera.help/hc/en-us/articles/
+201212339-Peer-Graded-Assignments">peer-grading
         system </a>.  </p> </li>
 
     <li> <b>Where are the slides and source code presented in the videos and the code skeletons provided for the programming assignments?</b>
