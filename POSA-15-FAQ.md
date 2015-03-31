@@ -1113,4 +1113,8 @@ f3cd6f9d1effbc1ab14b255937eb5033a85fabc4bO69643d38396666333033342d37
 <li> <b>Why do programs fail to download images when running in the Android emulator?<b>
 
 <p>Typical problems are (1) failure to download the image in a background thread and/or (2) the Android emulator needs to be configured to access the Internet.  Information on how to perform this configuration is available <A HREF="http://developer.android.com/tools/devices/emulator.html#emulatornetworking">here</A>. </p> </li>
+
+<li> <b>Can 3rd-party concurrency libraries or frameworks be used for the programming assignments?<b>
+
+<p>No 3rd-party concurrency libraries or frameworks can be used for the programming assignments since that would require the peer reviewers to (1) install these libraries/frameworks and (2) understand these libraries/frameworks.</p> </li>
   </ol> 
