@@ -1091,7 +1091,7 @@ f3cd6f9d1effbc1ab14b255937eb5033a85fabc4bO69643d38396666333033342d37
 
 <li> <b>How long does it take for the subtitles and downloadable MP4 videos to appear for the live lectures?</b>
 
-      <p>One of the innovative aspects of the POSA MOOCs is that the lectures are presented live, which helps keep the material "fresh" and the discussions interactive.  However, there will be a delay while the material is encoded for downloading and subtitled, all of which is handled by Coursera rather than the MOOC teaching staff, who have no control over this process, so you'll need to be patient.  The Supplemental Lectures are already subtitled, however, so if you'd like to read transcripts of earlier presentations on many of these topics feel free to watch those videos while the encoding and subtitling of the live lectures is occurring.
+      <p>One of the innovative aspects of the POSA MOOCs is that the lectures are presented live, which helps keep the material "fresh" and the discussions interactive.  However, there will be a delay of up to several days while the material is encoded for downloading and subtitled, all of which is handled by Coursera rather than the MOOC teaching staff, who have no control over this process, so you'll need to be patient.  The Supplemental Lectures are already subtitled, however, so if you'd like to read transcripts of earlier presentations on many of these topics feel free to watch those videos while the encoding and subtitling of the live lectures is occurring.
 </p> </li>
 
 <li> <b>How can students get help if their solutions to the programming assignments aren't working?</b>
