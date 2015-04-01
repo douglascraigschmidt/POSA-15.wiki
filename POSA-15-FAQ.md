@@ -485,7 +485,7 @@ or "I hate these lectures") will be ignored and/or removed since they generate m
 
       <p>We've created a GitHub repository for the 2015 POSA&nbsp;MOOC&nbsp;assignments and examples, which can be accessed <a href="https://github.com/douglascraigschmidt/POSA-15">here</a>. You can either install/use GitHub to access each folder in the repository (as described <a title="Link: https://class.coursera.org/posaconcurrency-001/wiki/Installing_and_Using_Eclipse_and_Git" href="https://class.coursera.org/posaconcurrency-001/wiki/Installing_and_Using_Eclipse_and_Git">here</a>) or you can download it in a single zip file.  We <em>strongly</em> recommend you learn to use Git rather than downloading the zip file.</p>
 
-    <p>You can browse the latest/greatest&nbsp;Android source code online <a href="https://android.googlesource.com">here</a> or download it <a href="http://source.android.com">here</a>.
+    <p>You can browse the latest/greatest&nbsp;Android source code online <a title="Link: https://android.googlesource.com" href="https://android.googlesource.com">here</a> or download it <a title="Link: http://source.android.com" href="http://source.android.com">here</a>. Likewise, you can browse the latest/greatest Java source code online <a href="http://hg.openjdk.java.net/jdk8/jdk8/jdk/file/687fd7c7986d/src">here</a> or download it&nbsp;<a href="http://www.mkyong.com/java/where-to-download-jdk-source-code/">here</a>. For example, if you want to find implementations of the Thread class (both Java and C++ versions) simply google "Thread site:android.googlesource.com" in your browser and you'll get a list of relevant links containing the implementations.
         </p> </li>
 
     <li> <b>How will the 2015 offering of the POSA MOOCs differ from 
