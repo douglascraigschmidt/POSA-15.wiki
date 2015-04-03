@@ -151,3 +151,7 @@ Google IO video: Anatomy and physiology of Android: https://youtu.be/G-36noTCaiA
 *    User or Daemon Runnable: https://github.com/douglascraigschmidt/LiveLessons/tree/master/UserOrDaemonRunnable
 *    User or Daemon Executor: https://github.com/douglascraigschmidt/LiveLessons/tree/master/UserOrDaemonExecutor
 *    Thread Join: https://github.com/douglascraigschmidt/LiveLessons/tree/master/ThreadJoinTest
+
+**HaMeR Framework:**
+
+* Where does message pool reside in memory: http://stackoverflow.com/questions/21730247/what-is-global-message-pool-in-android-where-does-it-reside-in-memory
