@@ -218,7 +218,7 @@
     *   Java 7.
     *   Eclipse Juno version or later (e.g., Kepler or Luna). See FAQ item #19 for information on using Android Studio.
 
-    In addition, Coursera recommends using the Chrome and Firefox browsers to view the course material. There's also a [mobile app](http://help.coursera.org/customer/portal/articles/1364448-mobile-faq) for Coursera MOOC, as well.
+    Make sure to use these versions of the software so that peer evaluation goes smoothly.  In addition, Coursera recommends using the Chrome and Firefox browsers to view the course material. There's also a [mobile app](http://help.coursera.org/customer/portal/articles/1364448-mobile-faq) for Coursera MOOC, as well.
 
 24.  <a name="24"></a>**Can students use programming language [X] for the course?**
 
