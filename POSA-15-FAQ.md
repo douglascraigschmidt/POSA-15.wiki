@@ -315,7 +315,7 @@
 
 41.  <a name="41"></a>**Can students use public source code repositories to store their solutions to the programming assignments?**
 
-    Please do not use public source code repositories (e.g., the freely available GitHub accounts) to store your solutions to the programming assignments. Publically available repositories encourage students to copy each others work, which is a violation fo the Coursera code of conduct that does not allow students to share work unless explicitly instructed by course policies.
+    <p>Please do not use public source code repositories (e.g., a freely available <A HREF="http://www.github.com">GitHub</a> accounts, which are public) to store your solutions to the programming assignments. Publically available repositories encourage students to copy each others work, which is a violation fo the Coursera code of conduct that does not allow students to share work unless explicitly instructed by course policies.  <A HREF="http://www.gitlab.com">GitLab</a> provides freely available private accounts, so you might want to check them out. </p>
 
 42.  <a name="42"></a>**What are some good techniques, tools, and methods for visualizing, analyzing, and debugging concurrent Java programs.**
 
