@@ -88,6 +88,7 @@ Google IO video: Anatomy and physiology of Android: https://youtu.be/G-36noTCaiA
 *   Bus factor: http://en.wikipedia.org/wiki/Bus_factor
 *   What is Reify: http://en.wikipedia.org/wiki/Reification
 *   OO App Frameworks: http://www.dre.vanderbilt.edu/~schmidt/CACM-frameworks.html
+*   OO Frameworks: http://www.dre.vanderbilt.edu/~schmidt/frameworks.html
 *   Hollywood Principle: http://www.dre.vanderbilt.edu/~schmidt/Coursera/articles/hollywood-principle.txt
 *  Observer Pattern in Android Frameworks:
 *     content provider and resolver framework: http://www.grokkingandroid.com/use-contentobserver-to-listen-to-changes/
@@ -105,6 +106,10 @@ Google IO video: Anatomy and physiology of Android: https://youtu.be/G-36noTCaiA
 *    Template method pattern: http://en.wikipedia.org/wiki/Template_method_pattern
 *    Strategy pattern: http://en.wikipedia.org/wiki/Strategy_pattern
 *    Factory Method pattern: http://en.wikipedia.org/wiki/Factory_method_pattern
+*    Closure: http://en.wikipedia.org/wiki/Closure_(computer_programming)
+*    Creation Pattern: http://en.wikipedia.org/wiki/Creational_pattern
+*    Proactor pattern: http://en.wikipedia.org/wiki/Proactor_pattern
+*    Pooling pattern: http://kircher-schwanninger.de/michael/publications/Pooling.pdf
   
 **Threads:**
 *    Java Thread: http://docs.oracle.com/javase/7/docs/api/java/lang/Thread.html
@@ -153,5 +158,35 @@ Google IO video: Anatomy and physiology of Android: https://youtu.be/G-36noTCaiA
 *    Thread Join: https://github.com/douglascraigschmidt/LiveLessons/tree/master/ThreadJoinTest
 
 **HaMeR Framework:**
-
 * Where does message pool reside in memory: http://stackoverflow.com/questions/21730247/what-is-global-message-pool-in-android-where-does-it-reside-in-memory
+
+** Week2 Links:**
+*    Activity: http://developer.android.com/reference/android/app/Activity.html
+*    Blog Painless Threading: http://android-developers.blogspot.com/2009/05/painless-threading.html
+*    Android HaMeR framework: https://developer.android.com/training/multiple-threads/communicate-ui.html
+*    AsyncTask Framework: http://developer.android.com/reference/android/os/AsyncTask.html
+*    Understanding processes and Threads: http://codetheory.in/android-handlers-runnables-loopers-messagequeue-handlerthread/
+
+**_Elements of concurrency Framework:_**
+*    Looper: http://developer.android.com/reference/android/os/Looper.html
+*    Message queue: http://developer.android.com/reference/android/os/MessageQueue.html
+*    Message: http://developer.android.com/reference/android/os/Message.html
+*    Handler: http://developer.android.com/reference/android/os/Handler.html
+*    Thread: http://developer.android.com/reference/java/lang/Thread.html
+*    Active Object Command Processor Pattern: Link did not work
+*    Runnable: http://developer.android.com/reference/java/lang/Runnable.html
+*    Future Task: http://developer.android.com/reference/java/util/concurrent/FutureTask.html
+*    Executor: http://developer.android.com/reference/java/util/concurrent/Executor.html
+*    Leaking a context: http://www.androiddesignpatterns.com/2013/01/inner-class-handler-memory-leak.html
+*    Event Loop: http://en.wikipedia.org/wiki/Event_loop
+*    Thread Local: http://developer.android.com/reference/java/lang/ThreadLocal.html
+*    Handlers: http://developer.android.com/reference/android/os/Handler.html
+*    Handler Thread: http://developer.android.com/reference/android/os/HandlerThread.html
+*    Android Looper, Handler,  HandlerThread: http://blog.nikitaog.me/2014/10/18/android-looper-handler-handlerthread-ii/
+*    Handler Callback Interface: http://developer.android.com/reference/android/os/Handler.Callback.html
+*    Intent Service: http://developer.android.com/reference/android/app/IntentService.html
+*    Handler Message Recycle: https://groups.google.com/forum/#!topic/android-developers/9pHuc7lGunY
+*    Lab assignment 2 memory leaks: http://www.androiddesignpatterns.com/2013/01/inner-class-handler-memory-leak.html
+*    App Resources: http://developer.android.com/guide/topics/resources/index.html
+*    Manifest Intro: http://developer.android.com/guide/topics/manifest/manifest-intro.html
+*    Countdown timer: http://developer.android.com/reference/android/os/CountDownTimer.html
