@@ -160,7 +160,7 @@ Google IO video: Anatomy and physiology of Android: https://youtu.be/G-36noTCaiA
 **HaMeR Framework:**
 * Where does message pool reside in memory: http://stackoverflow.com/questions/21730247/what-is-global-message-pool-in-android-where-does-it-reside-in-memory
 
-** Week2 Links:**
+**Week2 Links:**
 *    Activity: http://developer.android.com/reference/android/app/Activity.html
 *    Blog Painless Threading: http://android-developers.blogspot.com/2009/05/painless-threading.html
 *    Android HaMeR framework: https://developer.android.com/training/multiple-threads/communicate-ui.html
