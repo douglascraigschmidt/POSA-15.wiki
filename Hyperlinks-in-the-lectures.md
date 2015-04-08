@@ -10,6 +10,13 @@ Google IO video: Anatomy and physiology of Android: https://youtu.be/G-36noTCaiA
 *     Concurrent programming in Java book: http://gee.cs.oswego.edu/dl/cpj/
 *     POSA books: http://www.dre.vanderbilt.edu/~schmidt/POSA/
 
+**Lectures in Youtube:**
+*    Lecture 1: https://youtu.be/8CEURXnHp5A
+*    Lecture 2: https://youtu.be/tsW3j3ljkxw
+*    Lecture 3: https://youtu.be/PViMEUeQXRk
+*    Lecture 4: https://youtu.be/PnzB5Frvqf8
+*    Lecture 5: https://youtu.be/B_Ph_l6ujv0
+
 **Why Concurrency:**
  - Simplify program  structure
  - Increase performance
