@@ -266,7 +266,7 @@
 
 32.  <a name="32"></a>**Will there be much flexibility in the schedule of deadlines for programming assignments in the POSA MOOC?**
 
-    There will be_no_ flexibility in the schedule or partial credit for the programming assignments since this causes chaos with the peer grading system and greatly increases the load on the teaching staff, which is very small and has no spare time to keep track of flexible deadlines. However, students who unable to do the assignments in the allotted time frame should consider "auditing" the POSA MOOC for this offering and then take it again if/when it's offered again in the future. Please see item #29 in this FAQ for more information on if/when these MOOCs may be offered again.
+    There will be **no** flexibility in the schedule or partial credit for the programming assignments since this causes chaos with the peer grading system and greatly increases the load on the teaching staff, which is very small and has no spare time to keep track of flexible deadlines. However, students who unable to do the assignments in the allotted time frame should consider "auditing" the POSA MOOC for this offering and then take it again when it's offered again in the future. Please see item #29 in this FAQ for more information on when these MOOCs may be offered again.
 
 33.  <a name="33"></a>**How closely aligned will the programming assignments be between MOOCs in the MoCCA Specialization?**
 
