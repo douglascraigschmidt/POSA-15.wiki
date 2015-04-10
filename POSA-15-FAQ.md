@@ -42,7 +42,7 @@
 40. [How much of the Android software stack is covered by the MoCCA Specialization?](#40)
 41. [Can students use public source code repositories to store their solutions to the programming assignments?](#41)
 42. [What are some good techniques, tools, and methods for visualizing, analyzing, and debugging concurrent Java programs.](#42)
-43. [Where is the source code for examples and assignment solutions from the Vanderbilt courses [CS 282](http://www.dre.vanderbilt.edu/~schmidt/cs282/) on Android and [CS 251](http://www.dre.vanderbilt.edu/~schmidt/cs251/) on patterns?](#43)
+43. [Where is the source code for examples and assignment solutions from the Vanderbilt courses CS 282 on Android and CS 251 on patterns?](#43)
 44. [How much of a focus on patterns and frameworks will there be in this MOOC?](#44)
 45. [Why are there lecture videos on YouTube and on the POSA Coursera website?](#45)
 46. [Are there other programs students can write to get experience with more advanced Android concurrency and communication mechanisms if they find the programming assignments too easy?](#46)
