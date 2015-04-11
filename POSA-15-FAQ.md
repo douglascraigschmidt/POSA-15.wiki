@@ -69,7 +69,7 @@
 67. [Why do the times/days of the Live Lectures and Virtual Office Hours change?](#67)
 68. [Why do programs fail to download images when running in the Android emulator?](#68)
 69. [Can 3rd-party concurrency libraries or frameworks be used for the programming assignments?](#69)
-
+70. [Will the source code for the programming assignment solutions be made available?](#70)
 ## FAQ
 
 1.  <a name="1"></a>**What are the course learning objectives?**
@@ -471,3 +471,7 @@
 69.  <a name="69"></a>**Can 3rd-party concurrency libraries or frameworks be used for the programming assignments?**
 
     No 3rd-party concurrency libraries or frameworks can be used for the programming assignments since that would require the peer reviewers to (1) install these libraries/frameworks and (2) understand these libraries/frameworks.
+
+70.  <a name="70"></a>**Will the source code for the programming assignment solutions be made available?**
+
+    The source code will *not* be made available, but we'll go over the solutions in Virtual Office Hours.
