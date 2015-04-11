@@ -155,7 +155,7 @@
     After the POSA MOOC starts you'll also be able to download the videos and use the media player on your computer to obtain fine-grained control over the playback speed. The Coursera platform also provides English subtitles for all the videos based on the scripts we used to record them originally. Likewise, you can enable "captions" via the YouTube player to view subtitles at my [YouTube playlists](https://www.youtube.com/channel/UCt-Wvc_ojTzGLpjhruIXYSw/playlists "Link:
             https://www.youtube.com/channel/UCt-Wvc_ojTzGLpjhruIXYSw/playlists"). In addition, downloading PDF versions of the slides and reviewing them prior to watching the videos may aid with comprehension.
 
-    Students may also consider watching the videos multiple times, focusing on different aspects of the material each time (e.g., listening to the voice track, looking at the code and diagrams on the slides, etc.). If you have time, you might also want to read the material referenced by the links provided at the bottom of many slides, which are listed on the 2015 POSA Concurrency MOOC [wiki](https://share.coursera.org/wiki/index.php/Posaconcurrency-001:Main) maintained by students.
+    Students may also consider watching the videos multiple times, focusing on different aspects of the material each time (e.g., listening to the voice track, looking at the code and diagrams on the slides, etc.). If you have time, you might also want to read the material referenced by the links provided at the bottom of many slides, which are listed in the [wiki](https://github.com/douglascraigschmidt/POSA-15/wiki/Hyperlinks-in-the-lectures) maintained by students.
 
 12.  <a name="12"></a>**How do the CS 282 and CS 251 videos relate to the 2015 POSA MOOC videos?**
 
@@ -281,7 +281,7 @@
 
 35.  <a name="35"></a>**Will the links in the MOOC lecture videos be made clickable and/or consolidated into a single convenient location?**
 
-    Students in the POSA MOOC are crowd-sourcing the links from all the lecture slides and adding them to the POSA [wiki](https://share.coursera.org/wiki/index.php/Posaconcurrency-001:Main), so please contribute to this effort. All the lecture slides will be available in PDF form after the videos have been uploaded to the Coursera POSA MOOC websites each week, so you can also access the links that way. Note that the "Introduction" videos have no associated PDF files.
+    Students in the POSA MOOC are crowd-sourcing the links from all the lecture slides and adding them to this [wiki](https://github.com/douglascraigschmidt/POSA-15/wiki/Hyperlinks-in-the-lectures), so please contribute to this effort. All the lecture slides will be available in PDF form after the videos have been uploaded to the Coursera POSA MOOC websites each week, so you can also access the links that way. Note that the "Introduction" videos have no associated PDF files.
 
 36.  <a name="36"></a>**Where are good sources of tutorials and examples for Java and Android concurrency mechanisms?**
 
