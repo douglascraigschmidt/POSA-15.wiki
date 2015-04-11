@@ -70,6 +70,7 @@
 68. [Why do programs fail to download images when running in the Android emulator?](#68)
 69. [Can 3rd-party concurrency libraries or frameworks be used for the programming assignments?](#69)
 70. [Will the source code for the programming assignment solutions be made available?](#70)
+
 ## FAQ
 
 1.  <a name="1"></a>**What are the course learning objectives?**
