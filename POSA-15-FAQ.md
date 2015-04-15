@@ -62,7 +62,7 @@
 60. [How can I prepare in advance for the upcoming Programming Cloud Services for Android Handheld Systems MOOCs?](#60)
 61. [Why have the MOOCs in the MoCCA Specialization been split into multiple courses?](#61)
 62. [Is there a way to get the Android Virtual Device (AVD) emulator to run faster?](#62)
-63. [How can students install/use the SureLogic analysis tools?](#63)
+63. [How can students install/use the SureLogic concurrency analysis tools?](#63)
 64. [How long does it take for the subtitles and downloadable MP4 videos to appear for the live lectures?](#64)
 65. [How can students get help if their solutions to the programming assignments aren't working?](#65)
 66. [What is a "hook method"?](#66)
@@ -197,7 +197,7 @@
 
     You're welcome to use Android Studio as your development environment since the Java code skeletons we provide along with the assignment projects should work with either Eclipse or Android Studio. Moreover, you only need to upload Java source files to the Coursera peer evaluation site, so these Java files should also work fine with either Eclipse and Android Studio during the peer assessment process. Please make sure to use Android 5.1 (API version 22) with Android Studio since there seem to be bugs with the Android Studio emulator for Android 5.0\.
 
-     Please note that if you want to use the [SureLogic](http://www.surelogic.com/) analysis tools (see FAQ item #63) to help find race conditions and other concurrency hazards in your programs you'll need to use Eclipse since these tools only work as an Eclipse plug-in at this point. You're not required to use these tools, though they are_very_ helpful in pinpointing bugs in concurrent programs (speaking from personal experience).
+     Please note that if you want to use the [SureLogic](http://www.surelogic.com/) concurrency analysis tools (see FAQ item #63) to help find race conditions and other concurrency hazards in your programs you'll need to use Eclipse since these tools only work as an Eclipse plug-in at this point. You're not required to use these tools, though they are_very_ helpful in pinpointing bugs in concurrent programs (speaking from personal experience).
 
 20.  <a name="20"></a>**Is there a required textbook?**
 
@@ -422,9 +422,9 @@
 
     If you run on an Intel-based development machine we recommend you install the Intel [Hardware Accelerated Execution Manager (HAXM)](https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager), which greatly speeds up the performance of the AVD emulator. In order for HAXM to work you'll need an Intel processor with support for Intel VT-x, Intel EM64T (Intel 64), and Execute Disable (XD) Bit functionality, as well as least 1 GB of available RAM.
 
-63.  <a name="63"></a>**How can students install/use the SureLogic analysis tools?**
+63.  <a name="63"></a>**How can students install/use the SureLogic concurrency analysis tools?**
 
-    Installation instructions for the SureLogic analysis tools are available [here](http://www.surelogic.com/static/eclipse/install.html), a video showing how to install these tools on Android is available [here](http://youtu.be/WrWCiy_xANM), and a video showing how to use the Flashlight tool on an Android application is available [here](https://www.youtube.com/watch?v=WPoccVS4j1k&feature=youtu.be). These tools require that Eclipse run on Java 7\. Moreover, the version of Eclipse must be reasonably modern -- the installation instructions has details on versions of Eclipse that are supported (Android Studio is not yet supported). Please also cut and paste the following pre-activated license:
+    Installation instructions for the SureLogic concurrency analysis tools are available [here](http://www.surelogic.com/static/eclipse/install.html), a video showing how to install these tools on Android is available [here](http://youtu.be/WrWCiy_xANM), and a video showing how to use the Flashlight tool on an Android application is available [here](https://www.youtube.com/watch?v=WPoccVS4j1k&feature=youtu.be). These tools require that Eclipse run on Java 7\. Moreover, the version of Eclipse must be reasonably modern -- the installation instructions has details on versions of Eclipse that are supported (Android Studio is not yet supported). Please also cut and paste the following pre-activated license:
 
         [sl-#v1.0#(7da893fe23ff965eb334ac6467d577b05b8e25325644ecc97f0234baa
         1e35e085497104004d41e1ae35bfb453c999cbce66dea1b91bf50a9500acfc5a9ae7
