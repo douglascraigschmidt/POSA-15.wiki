@@ -388,7 +388,7 @@
 
 58.  <a name="58"></a>**Can students do extra assignments to improve their grade?**
 
-    No, the assignments are peer graded and thus require a non-trivial amount of work from other students in the class. As a result, there will be no extra assignments.
+    No, the assignments are peer graded and thus require a non-trivial amount of work from the teaching staff and other students in the class. As a result, there will be no extra assignments.  If you are unable to complete all the assignments please feel free to retake the MOOC the next time it is offered.
 
 59.  <a name="59"></a>**How can we convince our colleagues and management of the value of patterns and frameworks in practice?**
 
