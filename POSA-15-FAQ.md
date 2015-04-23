@@ -17,7 +17,7 @@
 15. [Who is eligible to take the MoCCA Specialization Capstone project course?](#15)
 16. [Do students who took the previous offering of MoCCA Specialization in 2014 need to retake them to continue with subsequent MoCCA Specialization series?](#16)
 17. [What is a "trans-institutional MOOC Specialization"?](#17)
-18. [Is it necessary to take Prof. Adam Porter MOOC prior to the POSA MOOC or can students take the POSA MOOC without taking his course?](#18)
+18. [Is it necessary to take the MOOCs in a particular order?](#18)
 19. [Can Android Studio be used as the development environment for the POSA MOOCs?](#19)
 20. [Is there a required textbook?](#20)
 21. [Where can students learn about how to configure their Android and Java environment to run the examples and complete the programming assignments?](#21)
@@ -189,9 +189,9 @@
             https://www.coursera.org/specialization/mobilecloudcomputing2/36"). In particular, the programming assignments and the course project for the MOOCs will be coordinated. Additional information on our trans-institutional MOOC Specialization is available [here](http://www.youtube.com/watch?v=JSkvChTSanM "Link:
             http://www.youtube.com/watch?v=JSkvChTSanM").
 
-18.  <a name="18"></a>**Is it necessary to take Prof. Adam Porter MOOC prior to the POSA MOOC or can students take the POSA MOOC without taking his course?**
+18.  <a name="18"></a>**Is it necessary to take the MOOCs in a particular order?**
 
-     It's not required to have taken Prof. Porter's MOOCs on [Programming Mobile Applications for Android Handheld Systems](https://www.coursera.org/course/android). If you just want to take some of the courses in this sequence--or take them all in different order--you're certainly welcome to do so, and you'll still learn a lot. You do need to be familiar with the core Java and Android topics he covered in his MOOC or you'll be lost (see [FAQ item #7](#7) about for suggestions on what you'll need to know and how to learn it). Naturally, if you take all the courses in this sequence in the order presented you'll gain a deeper, end-to-end understanding of handheld systems, their applications and services, as well as their integration into the cloud.
+     If you just want to take some of the courses in this sequence--or take them all in different order--you're certainly welcome to do so, and you'll still learn a lot. You do need to be familiar with the core Java and Android topics covered in Prof. Porter's MOOCs on [Programming Mobile Applications for Android Handheld Systems](https://www.coursera.org/course/android) or you'll be lost (see [FAQ item #7](#7) about for suggestions on what you'll need to know and how to learn it). Naturally, if you take all the courses in this sequence in the order presented you'll gain a deeper, end-to-end understanding of handheld systems, their applications and services, as well as their integration into the cloud.
 
 19.  <a name="19"></a>**Can Android Studio be used as the development environment for the POSA MOOCs?**
 
