@@ -1,0 +1,12 @@
+A list of image URLs for testing assignment #3 (sorted by size):
+*  http://goo.gl/vN99zL - Earth Orbit (9.1MB PNG)
+*  http://goo.gl/TqvC9q - CIBER Launch (4.054MB JPG)
+*  http://goo.gl/9P0zVY - ESP wallpaper(3.5MB JPG)
+*  http://goo.gl/tcLm2s - Unfolded Solar Array (3.272MB JPG)
+*  http://goo.gl/GGwMH7 - Turtle Mtns., ND (2.203MB JPG)
+*  http://goo.gl/rAerI7 - Mars Sinuous Ridge (1.264MB JPG)
+*  http://goo.gl/BXLvqS - NASA's InSight Lander (1.208MB JPG)
+*  http://goo.gl/Ndz03K - Dragon 1 (648KB JPG)
+*  http://goo.gl/anRbJ9 - Europa NASA (363.4KB JPG)
+*  http://goo.gl/Va5Qxq - Dragon 2 (283KB JPG)
+*  http://goo.gl/Qaosrz - Dragon 4 (175KB JPG)
