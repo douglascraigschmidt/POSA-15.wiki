@@ -1,4 +1,4 @@
-These is list if image URLs for testing. 
+A list of image URLs for testing assignment #2:
 *  http://goo.gl/vN99zL - Earth Orbit ()
 *  http://goo.gl/9P0zVY - ESP wallpaper()
 *  http://goo.gl/anRbJ9 - Europa NASA (Size 363.4 kB)
