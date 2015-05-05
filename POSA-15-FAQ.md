@@ -1,7 +1,7 @@
 ## Table of Contents
 
 1. [What are the course learning objectives?](#1)
-2. [What is the schedule and format for the course?](#2)
+2. [What is the schedule and format for the MOOCs?](#2)
 3. [What are "Section 0" Lectures and "Supplemental" Lectures?](#3)
 4. [How do these MOOCs compare/contrast with courses at Vanderbilt?](#4)
 5. [What are your assumptions about--and expectations for--students taking this MOOC?](#5)
@@ -85,19 +85,17 @@
 
     *   Know where to find additional sources of information on how to program mobile applications and services on Android handheld systems.
 
-2.  <a name="2"></a>**What is the schedule and format for the course?**
+2.  <a name="2"></a>**What is the schedule and format for the MOOCs?**
 
-    This MOOC uses a combination of live lectures and recorded lectures, which typically run for 4-5 weeks (the remaining week(s) are used for finishing up the assignments and peer evaluations).  You can view these live lectures in the following ways:
+    These MOOCs use a combination of live lectures and recorded lectures, which typically run for 4-5 weeks (the remaining week(s) are used for finishing up the assignments and peer evaluations).  You can view the live lectures in the following ways:
 
-    *   The interactive live lectures will be held on Monday mornings (beginning Monday, March 23rd), typically starting 10am or 11am eastern time via Google Hangout (the exact times will be posted to the Announcements page of the MOOC). These live lectures constitute the "official" content of the MOOC (see [item #3](#3) in the FAQ for info on the supplemental lectures). The lectures will be recorded by Google Hangout automatically and the "raw" version of the lecture will be available on YouTube shortly after they complete.
+    *   The interactive live lectures will be held on Monday mornings, typically starting at 11am eastern time via Google Hangout (the exact times will be posted to the Announcements page of the MOOC). These live lectures constitute the "official" content of the MOOC (see [item #3](#3) in the FAQ for info on the supplemental lectures). The lectures will be recorded by Google Hangout automatically and the "raw" version of the lecture will be available on YouTube shortly after they complete.
 
     *   The raw version will be post-produced and made available as MP4 videos in the POSA MOOC website a day or so after they are presented for students who aren't able to attend the live lectures. These videos will be split into two sections: (1) Slide presentations and (2) Q&A discussions of the slide presentations. Subtitles will be added by Coursera at whatever pace they can manage once the lecture videos are posted on the website.
 
-    We will also hold weekly "Virtual Office Hours" (VOH), which will be held on Wednesday or Thursday mornings (beginning Wednesday, March 25th), typically starting at 10am or 11am eastern time via Google Hangout (the exact times will be posted to the Announcements page of the MOOC). In the VOH sessions I'll answer questions from students and lead impromptu discussions with students live via Google Hangout and YouTube. VOHs will continue until the end of the MOOC (i.e., even after the Live Lectures are done) so I can present my solutions to the assignments and students can ask questions.  We will also use the VOH sessions to continue presenting lecture material that couldn't fit into the Monday timeslot. See [FAQ item #13](#13) for more information on VOH.
+    We will also hold weekly "Virtual Office Hours" (VOH), which will be held on Wednesday or Thursday mornings, typically starting at 11am eastern time via Google Hangout (the exact times will be posted to the Announcements page of the MOOC). In the VOH sessions I'll answer questions from students and lead impromptu discussions with students live via Google Hangout and YouTube. VOHs will continue until the end of the MOOC (i.e., even after the Live Lectures are done) so I can present my solutions to the assignments and students can ask questions.  We will also use the VOH sessions to continue presenting lecture material that couldn't fit into the Monday timeslot. See [FAQ item #13](#13) for more information on VOH.
 
-     There will be periodic programming assignments that will have a deadline, which will be clearly marked on the POSA MOOC websites and in the course calendar available by clicking on the calendar icon next to the "Upcoming Deadlines" label. This calendar is automatcally updated as the material is released. The programming assignments will be available by 9am eastern time (1pm UTC/GMT) on Monday mornings (ideally, they will be available before then).
-
-    Each week for the first several weeks (starting with Week 1) a programming assignment will be released via the POSA MOOC [GitHub repository](https://github.com/douglascraigschmidt/POSA-15/tree/master/assignments). Assignments will be due exactly two weeks from when they are released. Likewise, there will be weekly quizzes, released by the middle of each week, though their due dates will all be the last day of class so you can take them as time permits. There won't be any "late dates" for quizzes since they are due the last day of class.
+     There will be periodic programming assignments that will have a deadline, which will be clearly marked on the POSA MOOC websites and in the course calendar available by clicking on the calendar icon next to the "Upcoming Deadlines" label. This calendar is automatically updated as the material is released. The programming assignments will be available by 9am eastern time (1pm UTC/GMT) on Wednesday mornings for the first three weeks of the MOOC. Instructions and skeleton code for the programming assignments will be released via the POSA MOOC [GitHub repository](https://github.com/douglascraigschmidt/POSA-15/tree/master/assignments). Assignments will be due exactly two weeks from when they are released. Likewise, there will be weekly quizzes, released by the middle of each week, though their due dates will all be the last day of class so you can take them as time permits. There won't be any "late dates" for quizzes since they are due the last day of class.
 
 3.  <a name="3"></a>**What are "Section 0" Lectures and "Supplemental" Lectures?**
 
