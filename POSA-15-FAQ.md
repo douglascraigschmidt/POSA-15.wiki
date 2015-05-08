@@ -13,7 +13,7 @@
 11. [How can students understand and learn the material in the videos most effectively?](#11)
 12. [How do the CS 282 and CS 251 videos relate to the 2015 POSA MOOC videos?](#12)
 13. [What are "Virtual Office Hours"?](#13)
-14. [Will there be a Statement of Accomplishment for students who complete this class?](#14)
+14. [Will there be a Statement of Accomplishment or a "with distinction" certificate for students who complete this class?](#14)
 15. [Who is eligible to take the MoCCA Specialization Capstone project course?](#15)
 16. [Do students who took the previous offering of MoCCA Specialization in 2014 need to retake them to continue with subsequent MoCCA Specialization series?](#16)
 17. [What is a "trans-institutional MOOC Specialization"?](#17)
@@ -163,9 +163,9 @@
 
     All VOH sessions will be recorded, captioned, and uploaded to the Coursera website so students can watch them at their convenience offline if they can't make it to the live VOH events. Likewise, any questions post to the VOH discussion forums will be answered during the sessions. See [this paper](http://www.dre.vanderbilt.edu/~schmidt/PDF/POSA-MOOC.pdf) for more information on VOH.
 
-14.  <a name="14"></a>**Will there be a Statement of Accomplishment for students who complete this class?**
+14.  <a name="14"></a>**Will there be a Statement of Accomplishment or "with distinction" certificate for students who complete this class?**
 
-    No, the only documented way of receiving credit for this MOOC is via the Signature Track, where students who achieve the stated criterial receive a "Verified Certificate." Moreover, if you want to be eligible to take the Capstone project course, you'll need to follow the instructions described in the next FAQ entry below.
+    No, the only documented way of receiving credit for this MOOC is via the Signature Track, where students who achieve the stated criterial receive a "Verified Certificate." Moreover, there's only one track, i.e., there are no "normal" vs. "with distinction" tracks. If you want to be eligible to take the Capstone project course, you'll also need to follow the instructions described in the next FAQ entry below.
 
 15.  <a name="15"></a>**Who is eligible to take the MoCCA Specialization Capstone project course?**
 
