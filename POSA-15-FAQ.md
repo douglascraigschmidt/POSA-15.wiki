@@ -249,7 +249,7 @@
 
 29.  <a name="29"></a>**What are the plans/schedule for offering the MoCCA Specialization again in the future?**
 
-    We plan to offer the MoCCA Specialization again in the future, though we don't have concrete schedule yet. As soon as these schedule is finalized the start dates will be posted [here](https://www.coursera.org/specialization/mobilecloudcomputing2/36). Note that Prof. Porter's MOOCs on "Programming Mobile Applications for Android Handheld Systems" run much more frequently than the other MOOCs in the MoCCA Specialization. At some point we hope to increase the frequency at which these other MOOCs are offered, but there are no concrete plans yet.
+    We plan to offer the entire MoCCA Specialization again in the future, though we don't have concrete schedule yet. As soon as these schedule is finalized the start dates will be posted [here](https://www.coursera.org/specialization/mobilecloudcomputing2/36). Note that Prof. Porter's MOOCs on "Programming Mobile Applications for Android Handheld Systems" run much more frequently than the other MOOCs in the MoCCA Specialization. We also hope to increase the frequency at which these other MOOCs are offered, but there are no concrete plans yet.
 
 30.  <a name="30"></a>**How long will the course material be available online after the MOOC ends?**
 
