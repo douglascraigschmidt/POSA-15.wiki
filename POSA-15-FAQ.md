@@ -63,7 +63,7 @@
 61. [Why have the MOOCs in the MoCCA Specialization been split into multiple courses?](#61)
 62. [Is there a way to get the Android Virtual Device (AVD) emulator to run faster?](#62)
 63. [How can students install/use the SureLogic concurrency analysis tools?](#63)
-64. [How long does it take for the subtitles and downloadable MP4 videos to appear for the live lectures?](#64)
+64. [How long does it take for the post-processed videos, subtitles, and downloadable MP4 videos to appear for live lectures?](#64)
 65. [How can students get help if their solutions to the programming assignments aren't working?](#65)
 66. [What is a "hook method"?](#66)
 67. [Why do the times/days of the Live Lectures and Virtual Office Hours change?](#67)
@@ -445,9 +445,9 @@
         f3cd6f9d1effbc1ab14b255937eb5033a85fabc4bO69643d38396666333033342d37
         3939372d343031352d623063312d6237323334633631383839370a646174653d3230
         31352d30352d30360a6ae)]
-64.  <a name="64"></a>**How long does it take for the subtitles and downloadable MP4 videos to appear for the live lectures?**
+64.  <a name="64"></a>**How long does it take for the post-processed videos, subtitles, and downloadable MP4 videos to appear for live lectures?**
 
-    One of the innovative aspects of the POSA MOOCs is that the lectures are presented live, which helps keep the material "fresh" and the discussions interactive. However, there will be a delay of up to several days while the material is encoded for downloading and subtitled, all of which is handled by Coursera rather than the MOOC teaching staff, who have no control over this process, so you'll need to be patient. The Supplemental Lectures are already subtitled, however, so if you'd like to read transcripts of earlier presentations on many of these topics feel free to watch those videos while the encoding and subtitling of the live lectures is occurring.
+    One of the innovative aspects of the POSA MOOCs is that the lectures are presented live, which helps keep the material "fresh" and the discussions interactive. Post-processed videos of the live lectures are typically available in the "Video Lectures" page of the MOOC around 6-8 hours after the lectures complete.  However, there's a delay of up to several days while the material is encoded for downloading and subtitled, all of which is handled by Coursera rather than the MOOC teaching staff, who have no control over this process, so you'll need to be patient. The Supplemental Lectures are already subtitled, however, so if you'd like to read transcripts of earlier presentations on many of these topics feel free to watch those videos while the encoding and subtitling of the live lectures is occurring.
 
 65.  <a name="65"></a>**How can students get help if their solutions to the programming assignments aren't working?**
 
