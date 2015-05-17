@@ -70,6 +70,7 @@
 68. [Why do programs fail to download images when running in the Android emulator?](#68)
 69. [Can 3rd-party concurrency libraries or frameworks be used for the programming assignments?](#69)
 70. [Will the source code for the programming assignment solutions be made available?](#70)
+71. [What sorts of methods go into the Utils.java file and are they always used for each assignment?](#71)
 
 ## FAQ
 
@@ -472,3 +473,7 @@
 70.  <a name="70"></a>**Will the source code for the programming assignment solutions be made available?**
 
     The source code will *not* be made available, but we'll go over the solutions in Virtual Office Hours.
+
+71.  <a name="71"></a>**What sorts of methods go into the Utils.java file and are they always used for each assignment?**
+
+    Utils.java provides a library of methods that are useful for various assignments in the POSA MOOCs.  Not every method is needed for each assignment, however, though they are kept in one file to maximize reuse opportunities.
