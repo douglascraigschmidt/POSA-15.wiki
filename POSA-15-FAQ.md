@@ -89,7 +89,7 @@
 
     These MOOCs use a combination of live lectures and recorded lectures, which typically run for 4-5 weeks (the remaining week(s) are used for finishing up the assignments and peer evaluations).  You can view the live lectures in the following ways:
 
-    *   The interactive live lectures will be held on Monday mornings, typically starting at 11am eastern time via Google Hangout (the exact times will be posted to the Announcements page of the MOOC). These live lectures constitute the "official" content of the MOOC (see [item #3](#3) in the FAQ for info on the supplemental lectures). The lectures will be recorded by Google Hangout automatically and the "raw" version of the lecture will be available on YouTube shortly after they complete.
+    *   The interactive live lectures will be held on Monday mornings, typically starting at 11am eastern time via Google Hangout (the exact times will be posted to the Announcements page of the MOOC). These live lectures constitute the bulk of the "official" content of the MOOC, though some lectures for each week may also pre-recorded (also see [item #3](#3) in the FAQ for info on the so-called "supplemental lectures"). The lectures will be recorded by Google Hangout automatically and the "raw" version of the lecture will be available on YouTube shortly after they complete.
 
     *   The raw version will be post-produced and made available as MP4 videos in the POSA MOOC website a day or so after they are presented for students who aren't able to attend the live lectures. These videos will be split into two sections: (1) Slide presentations and (2) Q&A discussions of the slide presentations. Subtitles will be added by Coursera at whatever pace they can manage once the lecture videos are posted on the website.
 
