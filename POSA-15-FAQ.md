@@ -160,9 +160,9 @@
 
 13.  <a name="13"></a>**What are "Virtual Office Hours"?**
 
-    "Virtual Office Hours" (VOH) provide an opportunity for instructors to interact in real-time with students once a week on questions about material covered in the video lectures, quizzes, and programming assignments. Google Hangout on the Air and YouTube are used as the means to engage with students in VOH. There are YouTube playlists containing VOH videos for the [2013](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4IcAmAvXPU794VydFkzKeF)and [2014](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp6CV41KZwZGLHo1gD7nbH-l)POSA MOOCs.
+    "Virtual Office Hours" (VOH) provide an opportunity for instructors to interact in real-time with students once a week to answer questions about material covered in the video lectures, quizzes, and programming assignments. Google Hangout on the Air and YouTube are used as the means to engage with students in VOH. All VOH sessions will be recorded, captioned, and uploaded to the Coursera website so students can watch them at their convenience offline if they can't make it to the live VOH events. Likewise, questions post to the VOH discussion forums will be answered during the sessions. 
 
-    All VOH sessions will be recorded, captioned, and uploaded to the Coursera website so students can watch them at their convenience offline if they can't make it to the live VOH events. Likewise, any questions post to the VOH discussion forums will be answered during the sessions. See [this paper](http://www.dre.vanderbilt.edu/~schmidt/PDF/POSA-MOOC.pdf) for more information on VOH.
+See [this paper](http://www.dre.vanderbilt.edu/~schmidt/PDF/POSA-MOOC.pdf) for more information on VOH. There are YouTube playlists containing VOH videos for the [2013](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp4IcAmAvXPU794VydFkzKeF)and [2014](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp6CV41KZwZGLHo1gD7nbH-l) POSA MOOCs.  The VOH sessions for POA 2015 and beyond are integrated into the weekly videos.
 
 14.  <a name="14"></a>**Will there be a Statement of Accomplishment or "with distinction" certificate for students who complete this class?**
 
