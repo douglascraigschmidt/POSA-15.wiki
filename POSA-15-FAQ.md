@@ -71,6 +71,7 @@
 69. [Can 3rd-party concurrency libraries or frameworks be used for the programming assignments?](#69)
 70. [Will the source code for the programming assignment solutions be made available?](#70)
 71. [What sorts of methods go into the Utils.java file and are they always used for each assignment?](#71)
+72. [Is it necessary to watch the lecture videos prior to doing the programming assignments?](#72)
 
 ## FAQ
 
@@ -479,3 +480,7 @@
 71.  <a name="71"></a>**What sorts of methods go into the Utils.java file and are they always used for each assignment?**
 
     Utils.java provides a library of methods that are useful for various assignments in the POSA MOOCs.  Not every method is needed for each assignment, however, though they are kept in one file to maximize reuse opportunities.
+
+72.  <a name="72"></a>**Is it necessary to watch the lecture videos prior to doing the programming assignments?**
+
+    Yes, because the lecture videos provide many relevant hints and tips for completing the programming assignments correctly.  Moreover, the teach staff will ignore any questions that could be answered by watching the lecture videos, so make sure to watch them prior to starting the assignments.
