@@ -72,6 +72,7 @@
 70. [Will the source code for the programming assignment solutions be made available?](#70)
 71. [What sorts of methods go into the Utils.java file and are they always used for each assignment?](#71)
 72. [Is it necessary to watch the lecture videos prior to doing the programming assignments?](#72)
+73. [Can example code be used for the programming assignments?](#73)
 
 ## FAQ
 
@@ -484,3 +485,7 @@
 72.  <a name="72"></a>**Is it necessary to watch the lecture videos prior to doing the programming assignments?**
 
     Yes, because the lecture videos provide many relevant hints and tips for completing the programming assignments correctly.  Moreover, the teach staff will ignore any questions that could be answered by watching the lecture videos, so make sure to watch them prior to starting the assignments.
+
+73.  <a name="73"></a>**Can example code be used for the programming assignments?**
+
+    Yes, it's fine to use any of the example code provided by the teaching staff in programming assignment solutions.
