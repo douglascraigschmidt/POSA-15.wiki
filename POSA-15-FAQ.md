@@ -73,6 +73,7 @@
 71. [What sorts of methods go into the Utils.java file and are they always used for each assignment?](#71)
 72. [Is it necessary to watch the lecture videos prior to doing the programming assignments?](#72)
 73. [Can example code be used for the programming assignments?](#73)
+74. [How Were Professor White's Videos Made and Are There PDF Versions of the Material He Presents?](#74)
 
 ## FAQ
 
@@ -489,3 +490,7 @@
 73.  <a name="73"></a>**Can example code be used for the programming assignments?**
 
     Yes, it's fine to use any of the example code provided by the teaching staff in programming assignment solutions.
+
+74.  <a name="74"></a>**How Were Professor White's Videos Made and Are There PDF Versions of the Material He Presents?**
+
+A video showing how Professor White uses a lightboard to film his videos appears [here](https://www.youtube.com/watch?v=FYwXOLU4TKk&index=73&list=PLyUlngzGzkztgTizxM6_zqiw8sRj7vBm0).  However, there are no PDF versions of the material he presents - just the videos.
