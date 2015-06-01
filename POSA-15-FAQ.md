@@ -493,4 +493,4 @@
 
 74.  <a name="74"></a>**How Were Professor White's Videos Made and Are There PDF Versions of the Material He Presents?**
 
-A video showing how Professor White uses a lightboard to film his videos appears [here](https://www.youtube.com/watch?v=FYwXOLU4TKk&index=73&list=PLyUlngzGzkztgTizxM6_zqiw8sRj7vBm0).  However, there are no PDF versions of the material he presents - just the videos.
+     A video showing how Professor White uses a lightboard to film his videos appears [here](https://www.youtube.com/watch?v=FYwXOLU4TKk&index=73&list=PLyUlngzGzkztgTizxM6_zqiw8sRj7vBm0).  However, there are no PDF versions of the material he presents - just the videos.
