@@ -228,7 +228,7 @@
 
 25.  <a name="25"></a>**Where are the slides and source code presented in the videos and the code skeletons provided for the programming assignments?**
 
-    PDF versions of the slides will be available for download after the videos are released onto the POSA MOOC websites each week. These versions of the slides will have clickable links to make it easy to navigate to the supplemental material referenced in the slides.
+    PDF versions of the slides will be available for download after the videos are released onto the POSA MOOC websites each week. If you look at the left frame of the MOOC sessions page, you will see the Video Lectures link.  Follow that and you will see the lectures.  The slides can be viewed or downloaded by clicking on the link at the right that looks like a piece of paper.  The PDF versions of the slides have clickable links to make it easy to navigate to the supplemental material referenced in the slides.
 
     We've created GitHub repositories for the 2015 POSA MOOC assignments and examples, which can be accessed [here](https://github.com/douglascraigschmidt/POSA-15) and [here](https://github.com/juleswhite/mobilecloud-14/tree/master/examples). You can either install/use GitHub to access each folder in the repository (as described [here](https://class.coursera.org/posaconcurrency-001/wiki/Installing_and_Using_Eclipse_and_Git "Link: https://class.coursera.org/posaconcurrency-001/wiki/Installing_and_Using_Eclipse_and_Git")) or you can download it in a single zip file. We_strongly_ recommend you learn to use Git rather than downloading the zip file.
 
