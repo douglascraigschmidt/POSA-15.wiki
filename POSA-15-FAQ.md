@@ -386,7 +386,7 @@
 
 57.  <a name="57"></a>**What are rules for choosing the appropriate Android Context?**
 
-    See the discussiosn [here](http://www.doubleencore.com/2013/06/context/) and [here](http://possiblemobile.com/2013/06/context/) for an overview of which Contexts to choose for different situations.
+    See the discussions [here](http://possiblemobile.com/2013/06/context/) for an overview of which Contexts to choose for different situations.
 
 58.  <a name="58"></a>**Can students do extra assignments to improve their grade?**
 
