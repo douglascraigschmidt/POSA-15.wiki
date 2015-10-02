@@ -76,6 +76,7 @@
 74. [How Were Professor White's Videos Made and are there PDF Versions of His Material?](#74)
 75. [Can the Concepts Covered for Spring be Extended to Other Web Application Frameworks?](#75)
 76. [Can the software examples shown in this MOOC be used by students for other projects?](#76)
+77. [What will be the focus of the new POSA Content MOOC?](#77)
 
 ## FAQ
 
@@ -517,3 +518,39 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 76.  <a name="76"></a>**Can the software examples shown in this MOOC be used by students for other projects?**
 
       Yes, please see the <A HREF="http://www.dre.vanderbilt.edu/~schmidt/MOOC-license.html">MOOC open-source license</A> for details on how to use the software examples shown in this MOOC in other projects.
+
+77.  <a name="77"></a>**What will be the focus of the new POSA Content MOOC?**
+
+      The Fall 2015 offering of the MoCCA Specialization will include a new MOOC entitled "Programming Mobile Services for Android Handheld Systems: Content".  This MOOC will be inserted after the "Programming Mobile Services for Android Handheld Systems: Communication" MOOC and before the "Programming Cloud Services for Android Handheld Systems: Spring" MOOC.  Here's a rough outline of what will be covered in this MOOC (which is subject to change):
+
+<UL>
+<LI>Section 1: Introduction to Data Management on Android
+<UL>
+<LI>Part 1: Overview of Java and Android File I/O Classes
+<LI>Part 2: Overview of Relational Databases and SQL
+<LI>Part 3: Overview of SQLite
+<LI>Part 4: Programming with SQLite
+</UL>
+
+<LI>Section 2: Introduction to Content Management on Android
+<UL>
+<LI>Part 1: Overview of Android Content Providers
+<LI>Part 2: Overview of Android Content Resolvers
+<LI>Part 3: Developing Custom Content Providers
+<LI>Part 4: Concurrent and Asynchronous Access to Content Providers
+</UL>
+
+<LI>Section 3: Synchronizing Client and Server Data via Content Providers
+<UL>
+<LI>Part 1: Using Content Providers to Access RESTful Web Services
+<LI>Part 2: Synchronizing Android Clients and Web Services via SyncAdapters
+</UL>
+
+<LI>Section 4: Case Study Analyzes of Android Content Management
+<UL>
+<LI>Part 1: The ContactsProvider Case Study
+<LI>Part 2: The HobbitProvider Case Study
+<LI>Part 3: The WeatherService Case Study
+<LI>Part 4: The VideoUploadClient Case Study
+</UL>
+</UL>
