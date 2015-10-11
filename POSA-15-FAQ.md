@@ -106,7 +106,7 @@
 
      There will be periodic programming assignments that will have a deadline, which will be clearly marked on the MOOC websites and in the course calendar available by clicking on the calendar icon next to the "Upcoming Deadlines" label. This calendar is automatically updated as the material is released.  The programming assignments will be based on material covered in both the live and pre-recorded lectures (but not the Supplemental lectures discussed in [FAQ item #3](#3)).
 
-     The programming assignments will be available on Wednesday for the first three weeks of the MOOC. Please see [FAQ item #34](#34)) to learn how the programming assignments will be obtained, submitted, and assessed. Assignments will be due exactly two weeks from when they are released. Likewise, there will be weekly quizzes, released by the middle of each week, though their due dates will all be the last day of class so you can take them as time permits. There won't be any "late dates" for quizzes since they are due the last day of class.
+     The programming assignments will be available on Wednesday for the first three weeks of the MOOC. Please see [FAQ item #34](#34) to learn how the programming assignments will be obtained, submitted, and assessed. Assignments will be due exactly two weeks from when they are released. Likewise, there will be weekly quizzes, released by the middle of each week, though their due dates will all be the last day of class so you can take them as time permits. There won't be any "late dates" for quizzes since they are due the last day of class.
 
 3.  <a name="3"></a>**What are "Section 0" Lectures and "Supplemental" Lectures?**
 
