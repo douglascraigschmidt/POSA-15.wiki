@@ -77,6 +77,7 @@
 75. [Can the Concepts Covered for Spring be Extended to Other Web Application Frameworks?](#75)
 76. [Can the software examples shown in this MOOC be used by students for other projects?](#76)
 77. [What will be the focus of the new POSA Content MOOC?](#77)
+78. [Why are all the fields in the example code and assignments prefixed with "m"?]
 
 ## FAQ
 
@@ -554,3 +555,7 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 <LI>Part 4: The VideoUploadClient Case Study
 </UL>
 </UL>
+
+78.  <a name="78"></a>**Why are all the fields in the example code and assignments prefixed with "m"?**
+
+      This naming convention is used throughout all the Android source code, which is available for browsing online [here](https://android.googlesource.com "Link: https://android.googlesource.com") or for downloading [here](http://source.android.com "Link: http://source.android.com"). 
