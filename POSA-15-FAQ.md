@@ -555,6 +555,7 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 <LI>Part 4: The VideoUploadClient Case Study
 </UL>
 </UL>
+
 78.  <a name="78"></a>**Why are all the fields in the example code and assignments prefixed with 'm'?**
 
       This naming convention is used throughout all the Android source code, which is available for browsing online [here](https://android.googlesource.com "Link: https://android.googlesource.com") or for downloading [here](http://source.android.com "Link: http://source.android.com"). 
