@@ -277,7 +277,7 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
 30.  <a name="30"></a>**How long will the course material be available online after the MOOC ends?**
 
-    We plan to keep the videos, presentations, discussion forum postings and responses, etc. available indefinitely. Future offerings of the MOOC will use different locations for the videos and source code, so the existing material should still be available at the existing locations.
+    We keep the videos, presentations, discussion forum postings and responses, etc. available as long as Coursera allows, so the existing material should be available unless they remove it for some reason beyond our control. The programming assignments, however, are only available during the period in which the MOOC is active.  When we migrate to the new on-demand system the programming assignments will also be available as long as Coursera allows.
 
 31.  <a name="31"></a>**Where is the source code that corresponds to the pathnames embedded in the slides shown in the videos?**
 
