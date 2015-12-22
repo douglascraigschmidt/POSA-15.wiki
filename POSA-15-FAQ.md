@@ -525,7 +525,7 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
 77.  <a name="77"></a>**What will be the focus of the new POSA Content MOOC?**
 
-      The Fall 2015 offering of the MoCCA Specialization will include a new MOOC entitled "Programming Mobile Services for Android Handheld Systems: Content".  This MOOC will be inserted after the "Programming Mobile Services for Android Handheld Systems: Communication" MOOC and before the "Programming Cloud Services for Android Handheld Systems: Spring" MOOC.  Here's a rough outline of what will be covered in this MOOC (which is subject to change):
+      The Fall 2015 offering of the MoCCA Specialization will include a new MOOC entitled "Programming Mobile Services for Android Handheld Systems: Content".  This MOOC is optional for the Fall 2015 MoCCA Specialization (but will be mandatory for the 2016 MoCCA Specialization) and will be inserted after the "Programming Mobile Services for Android Handheld Systems: Communication" MOOC and before the "Programming Cloud Services for Android Handheld Systems: Spring" MOOC.  Here's a rough outline of what will be covered in this MOOC (which is subject to change):
 
     * Section 1: Introduction to Data Management on Android
 <UL>
