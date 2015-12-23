@@ -80,6 +80,7 @@
 78. [Why are all the fields in the example code and assignments prefixed with "m"?](#78)
 79. [Why is the POSA Communication MOOC longer than the other MOOCs in the MoCCA Specialization?](#79)
 80. [When will the final grades and certificates be available after the MOOC ends?](#80)
+81. [What is the impact of transitioning the MoCCA Specialization to the new Coursera platform?](#81)
 
 
 ## FAQ
@@ -567,4 +568,20 @@ Naturally, this process doesn't happen overnight - we've been doing this for 20+
 
 80.  <a name="80"></a>**When will the final grades and certificates be available after the MOOC ends?**
 
-The final grades and certificates are typically available 2-3 weeks after the MOOC ends.
+       The final grades and certificates are typically available 2-3 weeks after the MOOC ends.
+
+81. <a name="81"></a>**What is the impact of transitioning the MoCCA Specialization to the new Coursera platform?**
+
+       The MoCCA Specialization (like a Coursera Specializations) is migrating to the new Coursera platform, which will have the following impacts
+
+    * The future sessions that were open (posacontent, mobilecloudprogram, and mobilecloudsecurity) have been closed for enrollment. Learners who have enrolled and paid for these individual courses will be refunded, as they will run on the new platform. Refunds will be processed in early January, and if they'd like to take those respective courses on the new platform, they can pre-enroll and will have to submit a new payment.
+
+    * Learners that have completed any courses in the MoCCA Specialization on the old platform will have credit for the respective classes on the new platform.
+
+   * Learners who have paid for and earned/are currently earning any of the certificates need not worry. Their progress will be carried over to the new platform. This includes those currently working in the open session (posacommunication)
+
+   * All bulk pay learners will have their payments carried over to the new platform
+
+   * If a learner has completed any of the four courses in the series that come prior to the new course (posacontent), they will have credit for it; therefore it shouldn't hinder their ability to earn the entire specialization.
+
+   * Some of these resolutions won't be immediately visible as the Coursera engineering teams are working at limited capacity during the holidays. All transitory issues will be handled by the week of January 4th, once Coursera is back up to their full capacity.
